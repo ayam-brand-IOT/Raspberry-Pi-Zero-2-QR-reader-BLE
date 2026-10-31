@@ -40,7 +40,7 @@ Rspi_QR_BLE/
 ├── src/rspi_qr_ble/
 │   ├── app.py              # Punto de entrada: arranca scanner + servidor BLE
 │   ├── config.py           # Settings leídas desde variables de entorno
-│   ├── camera_scanner.py   # Hilo de captura: Picamera2 o OpenCV
+│   ├── camera_scanner.py   # Captura Picamera2/OpenCV + decodificación zbar en paralelo
 │   ├── scan_gate.py        # Deduplicador: evita re-emitir el mismo QR por frames
 │   ├── qr_buffer.py        # Buffer thread-safe con lógica de ACK y timeout
 │   ├── ble_gatt_server.py  # Servidor GATT sobre BlueZ D-Bus
@@ -84,13 +84,42 @@ Todas tienen valor por defecto; en producción se configuran en el unit de syste
 | `BLE_QR_DATA_CHAR_UUID` | `12345678-...abd` | UUID de la characteristic de datos |
 | `BLE_QR_REQ_CHAR_UUID` | `12345678-...abe` | UUID de la characteristic de request |
 | `ACK_TIMEOUT_MS` | `15000` | Ms sin ACK antes de rearmar el QR |
-| `SCAN_INTERVAL_MS` | `120` | Intervalo entre frames de cámara (ms) |
+| `SCAN_INTERVAL_MS` | `0` | Pausa extra entre frames (ms). La captura ya espera el siguiente frame de la cámara |
+| `DECODE_WORKERS` | `2` | Hilos decodificando en paralelo; ver *Rendimiento* |
+| `QR_DECODER` | `auto` | `auto` (zbar si está, si no OpenCV), `zbar` u `opencv`. Nombrar uno explícitamente falla al arrancar si no está instalado |
+| `QR_TRY_INVERTED` | `1` | Leer también etiquetas blanco sobre negro. La polaridad alterna por frame y se queda fija al leer: sin decodificación extra |
+| `QR_DETECT_MULTI` | `0` | Buscar varios QR por frame. ~1.8× más caro y OpenCV 4.10 truena en él con frames reales |
 | `QR_DISAPPEAR_RESET_MS` | `1200` | Ms sin ver el QR para considerarlo nuevo |
-| `CAMERA_WIDTH` | `1280` | Resolución horizontal de captura |
-| `CAMERA_HEIGHT` | `720` | Resolución vertical de captura |
+| `CAMERA_WIDTH` | `640` | Resolución horizontal de captura |
+| `CAMERA_HEIGHT` | `480` | Resolución vertical de captura (720p da 1.3 fps en la Zero 2 W) |
 | `CAMERA_INDEX` | `0` | Índice de cámara OpenCV (solo si `CAMERA_BACKEND=opencv`) |
-| `CAMERA_BACKEND` | `picamera2` | `picamera2` (Pi CSI) o `opencv` (USB/webcam) |
+| `CAMERA_BACKEND` | `picamera2` | `picamera2` (Pi CSI, captura YUV420) o `opencv` (USB/webcam) |
 | `LOG_LEVEL` | `INFO` | `DEBUG`, `INFO`, `WARNING`, `ERROR` |
+
+---
+
+## Rendimiento
+
+Mismo pipeline que `../Rspi_QR_ESPNOW`, medido ahí en la Pi Zero 2 W + OV5647
+(`cam-inbound`): zbar tarda ~64 ms por frame de 640×480, así que un solo hilo
+llega a ~15 fps. zbar corre en C y suelta el GIL, de modo que `DecodePipeline`
+reparte los frames entre `DECODE_WORKERS` hilos y devuelve los resultados en
+orden de captura (`ScanGate` y `PolarityPlanner` dependen de ese orden). Cada
+hilo tiene su propio decodificador: el de OpenCV no es thread-safe. La captura
+pide YUV420 y entrega el plano Y, que ya es la imagen en gris que quiere zbar.
+
+| Pipeline (QR a la vista) | fps | CPU (de 400%) |
+|---|---|---|
+| Antes (ESPNOW): RGB888, 2 × `cvtColor`, zbar, sleep de 40 ms | 8.8 | — |
+| YUV + zbar, 1 hilo | 13.2 | 117% |
+| **YUV + zbar, 2 hilos (default)** | **26** | **218%** |
+
+La versión anterior de este repo era más lenta que la primera fila: OpenCV
+(~3.4× más lento que zbar), 1280×720 y 120 ms de sleep por frame.
+
+Dos hilos alcanzan los 30 fps del sensor y dejan dos núcleos para BlueZ.
+`import cv2` congela el proceso ~6 s con el GIL tomado, por eso `app.main()`
+lo carga antes de arrancar cualquier hilo.
 
 ---
 
@@ -105,7 +134,7 @@ sudo apt update
 sudo apt install -y \
   bluetooth bluez bluez-tools \
   python3-dbus python3-gi python3-opencv python3-picamera2 \
-  python3-venv
+  python3-venv libzbar0
 ```
 
 ### 2. Verificaciones previas
@@ -145,7 +174,7 @@ sudo systemctl restart bluetooth
 cd /home/pi/Tote/Rspi_QR_BLE
 python3 -m venv --system-site-packages .venv
 source .venv/bin/activate
-pip install -e .
+pip install -e ".[zbar]"
 ```
 
 ### 5. Probar manualmente

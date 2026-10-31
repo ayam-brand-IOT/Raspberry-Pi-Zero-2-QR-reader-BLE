@@ -11,6 +11,13 @@ def _env_int(name: str, default: int) -> int:
     return int(raw)
 
 
+def _env_bool(name: str, default: bool) -> bool:
+    raw = os.getenv(name)
+    if raw is None:
+        return default
+    return raw.strip().lower() in ("1", "true", "yes", "on")
+
+
 @dataclass(frozen=True)
 class Settings:
     ble_device_name: str = os.getenv("BLE_DEVICE_NAME", "QR-Reader")
@@ -18,11 +25,27 @@ class Settings:
     qr_data_char_uuid: str = os.getenv("BLE_QR_DATA_CHAR_UUID", "12345678-1234-1234-1234-123456789abd")
     qr_req_char_uuid: str = os.getenv("BLE_QR_REQ_CHAR_UUID", "12345678-1234-1234-1234-123456789abe")
     ack_timeout_ms: int = _env_int("ACK_TIMEOUT_MS", 15000)
-    scan_interval_ms: int = _env_int("SCAN_INTERVAL_MS", 120)
+    #  Extra pause between frames. Zero: the capture blocks until the camera's
+    #  next frame, so the loop paces itself at the sensor's rate.
+    scan_interval_ms: int = _env_int("SCAN_INTERVAL_MS", 0)
+    #  Threads decoding in parallel. zbar releases the GIL, so on the Zero 2 W
+    #  (4 cores, 640x480, ~64 ms per decode) one worker tops out at ~15 fps
+    #  and two reach the camera's 30 fps using about two cores.
+    decode_workers: int = _env_int("DECODE_WORKERS", 2)
     qr_disappear_reset_ms: int = _env_int("QR_DISAPPEAR_RESET_MS", 1200)
-    camera_width: int = _env_int("CAMERA_WIDTH", 1280)
-    camera_height: int = _env_int("CAMERA_HEIGHT", 720)
+    #  640x480: 720p runs at 1.3 fps on the Zero 2 W and is not viable.
+    camera_width: int = _env_int("CAMERA_WIDTH", 640)
+    camera_height: int = _env_int("CAMERA_HEIGHT", 480)
     camera_index: int = _env_int("CAMERA_INDEX", 0)
     camera_backend: str = os.getenv("CAMERA_BACKEND", "picamera2").lower()
+    #  The multi-symbol pass costs ~1.8x a single one and OpenCV 4.10 crashes
+    #  in it on real frames; one tote label is in view at a time.
+    qr_detect_multi: bool = _env_bool("QR_DETECT_MULTI", False)
+    #  "auto" prefers zbar (3.4x faster, reads labels 2.5x smaller) and falls
+    #  back to OpenCV; naming one explicitly fails at boot if it is missing.
+    qr_decoder: str = os.getenv("QR_DECODER", "auto").lower()
+    #  Also read white-on-black labels: the polarity alternates per frame and
+    #  sticks on a hit, so it costs no extra decode.
+    qr_try_inverted: bool = _env_bool("QR_TRY_INVERTED", True)
     log_level: str = os.getenv("LOG_LEVEL", "INFO").upper()
 

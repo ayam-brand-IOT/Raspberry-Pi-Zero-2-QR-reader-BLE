@@ -7,8 +7,13 @@ name = "rspi-qr-ble"
 version = "0.1.0"
 description = "Raspberry Pi Zero 2 QR camera reader — BLE GATT server compatible with tote_inbound/tote_outbound"
 readme = "README.md"
-requires-python = ">=3.7"
+requires-python = ">=3.9"
 dependencies = []
+
+[project.optional-dependencies]
+# zbar decodes ~3x faster than OpenCV and reads much smaller labels; it needs
+# the system library too: apt install libzbar0
+zbar = ["pyzbar>=0.1.9"]
 
 [tool.setuptools]
 package-dir = {"" = "src"}
