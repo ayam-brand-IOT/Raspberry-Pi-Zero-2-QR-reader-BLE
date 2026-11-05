@@ -47,11 +47,15 @@ Rspi_QR_BLE/
 │   ├── __main__.py
 │   └── __init__.py
 ├── systemd/
-│   └── rspi-qr-ble.service
+│   ├── rspi-qr-ble.service
+│   └── qr-live.service     # Preview en :8081; se turna la cámara con el escáner
 ├── tools/
 │   ├── ble_tester.py       # Simula un cliente BLE (ESP32) desde otra máquina
-│   └── qr_debug_live.py    # Stream MJPEG o ventana con overlay de detección QR
+│   ├── qr_debug_live.py    # Preview MJPEG con el pipeline del servicio
+│   └── install_pi.sh       # Instalación completa en la Pi (sudo)
 ├── tests/
+│   ├── test_decode_frame.py
+│   ├── test_polarity.py
 │   ├── test_qr_buffer.py
 │   └── test_scan_gate.py
 └── pyproject.toml
@@ -219,9 +223,32 @@ python tools/ble_tester.py
 
 ### `tools/qr_debug_live.py` — Stream visual de detección QR
 
-Muestra en tiempo real el overlay de detección (recuadro, texto decodificado, FPS).
+Muestra en tiempo real el overlay de detección (recuadro, texto decodificado),
+los fps de decodificación, el % de cuadros que leen, la nitidez (varianza del
+Laplaciano: girar el lente hasta que llegue al máximo) y el brillo medio.
 
-Stream MJPEG desde laptop/navegador:
+Usa el mismo pipeline que el servicio (YUV420, zbar, `DecodePipeline` en
+`--workers` hilos, polaridad alterna, mismos `CAMERA_*` / `DECODE_WORKERS`), así
+que lo que lee el preview es lo que lee producción, a la misma velocidad: 30 fps
+en la Pi Zero 2 W de `cam-inbound`. Dibujar y comprimir el JPEG va en otro hilo,
+limitado por `--stream-fps` (12); si la imagen se atrasa por Wi-Fi, bajar
+`--stream-quality` (50) o usar `--stream-scale 0.75`. El decodificador siempre ve
+el cuadro completo.
+
+### Como servicio: `qr-live`
+
+Solo un proceso puede tener la cámara, así que el preview y el escáner se turnan:
+
+```bash
+sudo systemctl start qr-live    # detiene rspi-qr-ble (Conflicts=) y abre :8081
+sudo systemctl stop qr-live     # vuelve a arrancar rspi-qr-ble solo
+```
+
+`qr-live` nunca se habilita: un reinicio siempre regresa al escáner, y si el
+preview se cae o se detiene, `ExecStopPost` vuelve a poner el escáner en
+producción. `tools/install_pi.sh` instala las dos unidades.
+
+A mano, desde laptop/navegador:
 
 ```bash
 python tools/qr_debug_live.py --backend picamera2 --mode mjpeg --port 8081

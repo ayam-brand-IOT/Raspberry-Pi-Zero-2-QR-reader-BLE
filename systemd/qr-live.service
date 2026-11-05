@@ -1,0 +1,21 @@
+[Unit]
+Description=Live camera preview for aiming the Tote QR camera (port 8081)
+# Only one process can own the camera. Conflicts= works both ways: starting
+# this stops the scanner, and starting the scanner stops this.
+Conflicts=rspi-qr-ble.service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/Tote/Rspi_QR_BLE
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/pi/Tote/Rspi_QR_BLE/.venv/bin/python tools/qr_debug_live.py
+# Stopping the preview — or the preview dying — puts the scanner back in
+# production, so nobody can walk away with the scanner off. "+" runs it as
+# root; --no-block because systemd is mid-transaction here.
+ExecStopPost=+/bin/systemctl --no-block start rspi-qr-ble.service
+
+# No [Install] on purpose: never enabled, so a reboot always comes back up as
+# the scanner.
