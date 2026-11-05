@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
 # Installs Rspi_QR_BLE on a Raspberry Pi as a systemd service.
 #
-#   sudo bash tools/install_pi.sh                  # inbound: QR-Reader
-#   sudo bash tools/install_pi.sh QR-Reader-OUT    # outbound
+#   sudo bash tools/install_pi.sh             # inbound: QR-Reader, default UUIDs
+#   sudo bash tools/install_pi.sh outbound    # QR-Reader-OUT, its own UUIDs
 #
-# The optional argument is the BLE name the door ESP32 looks for.
+# Outbound gets systemd/rspi-qr-ble.outbound.conf as a drop-in; inbound has
+# it removed, so re-running with the other role switches a Pi cleanly.
 #
 # Runs as root but installs for the user who called sudo, from wherever the
 # repo sits, so the unit file's /home/pi paths are rewritten on the way in.
@@ -18,7 +19,13 @@ fi
 
 RUN_USER="${SUDO_USER:-pi}"
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-BLE_NAME="${1:-QR-Reader}"
+ROLE="${1:-inbound}"
+DROPIN=/etc/systemd/system/rspi-qr-ble.service.d/outbound.conf
+
+case "${ROLE}" in
+  inbound|outbound) ;;
+  *) echo "Unknown role '${ROLE}': expected inbound or outbound" >&2; exit 1 ;;
+esac
 
 echo "== [1/6] System packages"
 apt-get update
@@ -59,9 +66,15 @@ echo "== [5/6] systemd units"
 for unit in rspi-qr-ble.service qr-live.service; do
   sed -e "s|^User=.*|User=${RUN_USER}|" \
       -e "s|/home/pi/Tote/Rspi_QR_BLE|${REPO_DIR}|g" \
-      -e "s|^Environment=BLE_DEVICE_NAME=.*|Environment=BLE_DEVICE_NAME=${BLE_NAME}|" \
       "${REPO_DIR}/systemd/${unit}" > "/etc/systemd/system/${unit}"
 done
+if [[ "${ROLE}" == outbound ]]; then
+  mkdir -p "$(dirname "${DROPIN}")"
+  cp "${REPO_DIR}/systemd/rspi-qr-ble.outbound.conf" "${DROPIN}"
+else
+  rm -f "${DROPIN}"
+fi
+echo "Role: ${ROLE}"
 systemctl daemon-reload
 # qr-live is never enabled: a reboot always comes back up as the scanner.
 systemctl enable rspi-qr-ble.service

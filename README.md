@@ -48,6 +48,7 @@ Rspi_QR_BLE/
 │   └── __init__.py
 ├── systemd/
 │   ├── rspi-qr-ble.service
+│   ├── rspi-qr-ble.outbound.conf  # Drop-in: nombre y UUIDs del outbound
 │   └── qr-live.service     # Preview en :8081; se turna la cámara con el escáner
 ├── tools/
 │   ├── ble_tester.py       # Simula un cliente BLE (ESP32) desde otra máquina
@@ -83,7 +84,7 @@ Todas tienen valor por defecto; en producción se configuran en el unit de syste
 
 | Variable | Default | Descripción |
 |---|---|---|
-| `BLE_DEVICE_NAME` | `QR-Reader` | Nombre BLE anunciado. Usar `QR-Reader-OUT` para outbound. |
+| `BLE_DEVICE_NAME` | `QR-Reader` | Nombre BLE anunciado. Outbound: `QR-Reader-OUT` (ver *Inbound y outbound*) |
 | `BLE_SERVICE_UUID` | `12345678-...abc` | UUID del servicio GATT |
 | `BLE_QR_DATA_CHAR_UUID` | `12345678-...abd` | UUID de la characteristic de datos |
 | `BLE_QR_REQ_CHAR_UUID` | `12345678-...abe` | UUID de la characteristic de request |
@@ -129,7 +130,42 @@ lo carga antes de arrancar cualquier hilo.
 
 ## Despliegue en Raspberry Pi Zero 2
 
-Probado en Raspberry Pi OS Bookworm con cámara CSI y Bluetooth integrado.
+Probado en Raspberry Pi OS Bookworm y en Debian/Raspbian 13 (trixie) con cámara
+CSI y Bluetooth integrado.
+
+### Instalación rápida
+
+Copiar el repo a la Pi (por ejemplo `~/Tote/Rspi_QR_BLE`) y correr:
+
+```bash
+sudo bash tools/install_pi.sh             # inbound
+sudo bash tools/install_pi.sh outbound    # outbound
+```
+
+Hace los pasos 1–6 de abajo para el usuario que llamó a `sudo` y desde donde
+esté el repo, e instala también `qr-live`. Se puede volver a correr.
+
+### Inbound y outbound
+
+Cada puerta tiene su propio nombre y UUIDs, para que el ESP32 outbound nunca se
+empareje con el lector inbound:
+
+| Variable | Inbound (default) | Outbound |
+|---|---|---|
+| `BLE_DEVICE_NAME` | `QR-Reader` | `QR-Reader-OUT` |
+| `BLE_SERVICE_UUID` | `12345678-1234-1234-1234-123456789abc` | `12345678-1234-1234-1234-223456789abc` |
+| `BLE_QR_DATA_CHAR_UUID` | `12345678-1234-1234-1234-123456789abd` | `12345678-1234-1234-1234-223456789abd` |
+| `BLE_QR_REQ_CHAR_UUID` | `12345678-1234-1234-1234-123456789abe` | `12345678-1234-1234-1234-223456789abe` |
+
+Outbound los recibe de `systemd/rspi-qr-ble.outbound.conf`, que el instalador
+pone como drop-in en `/etc/systemd/system/rspi-qr-ble.service.d/outbound.conf`;
+con el rol inbound lo quita. Para ver qué valores tiene el servicio:
+`systemctl show rspi-qr-ble -p Environment`.
+
+Despliegues actuales: `cam-inbound` (usuario `tristan`) y `cam-outbound`
+(usuario `cam`), las dos Pi Zero 2 W con OV5647.
+
+### Instalación paso a paso
 
 ### 1. Dependencias del sistema
 
@@ -190,7 +226,11 @@ python -m rspi_qr_ble
 Para el canal outbound:
 
 ```bash
-BLE_DEVICE_NAME=QR-Reader-OUT python -m rspi_qr_ble
+BLE_DEVICE_NAME=QR-Reader-OUT \
+BLE_SERVICE_UUID=12345678-1234-1234-1234-223456789abc \
+BLE_QR_DATA_CHAR_UUID=12345678-1234-1234-1234-223456789abd \
+BLE_QR_REQ_CHAR_UUID=12345678-1234-1234-1234-223456789abe \
+python -m rspi_qr_ble
 ```
 
 ### 6. Instalar como servicio systemd
@@ -199,7 +239,15 @@ BLE_DEVICE_NAME=QR-Reader-OUT python -m rspi_qr_ble
 sudo cp systemd/rspi-qr-ble.service /etc/systemd/system/
 sudo systemctl daemon-reload
 sudo systemctl enable --now rspi-qr-ble.service
+
+# Solo outbound:
+sudo mkdir -p /etc/systemd/system/rspi-qr-ble.service.d
+sudo cp systemd/rspi-qr-ble.outbound.conf /etc/systemd/system/rspi-qr-ble.service.d/outbound.conf
+sudo systemctl daemon-reload && sudo systemctl restart rspi-qr-ble
 ```
+
+Si el usuario no es `pi`, ajustar `User=` y las rutas de la unidad; el
+instalador ya lo hace.
 
 Verificar:
 
