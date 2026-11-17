@@ -182,9 +182,17 @@ class DecodePipeline:
 
 
 class CameraScanner:
-    def __init__(self, settings: Settings, on_scan: Callable[[str], None]) -> None:
+    def __init__(
+        self,
+        settings: Settings,
+        on_scan: Callable[[str], None],
+        on_seen: Optional[Callable[[str], None]] = None,
+    ) -> None:
         self._settings = settings
         self._on_scan = on_scan
+        #  Every decoded frame, not only new sightings: the buffer uses it to
+        #  know whether the code is still in view when the ESP32 asks.
+        self._on_seen = on_seen
         self._stop_event = threading.Event()
         self._thread: Optional[threading.Thread] = None
         self._gate = ScanGate(settings.qr_disappear_reset_ms)
@@ -253,6 +261,8 @@ class CameraScanner:
                 # capture.read() blocks until the camera's next frame, so the
                 # loop paces itself; no sleep is needed to stay off the CPU.
                 for decoded in pipeline.feed(capture.read()):
+                    if decoded and self._on_seen is not None:
+                        self._on_seen(decoded)
                     emitted = self._gate.observe(decoded)
                     if emitted:
                         LOG.info("QR detected: %s", emitted)

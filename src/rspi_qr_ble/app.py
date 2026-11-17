@@ -32,8 +32,13 @@ def main() -> None:
     else:
         log.info("[SYS] OpenCV loaded in %.1fs", time.monotonic() - started)
 
-    qr_buffer = QRBuffer(settings.ack_timeout_ms)
-    scanner = CameraScanner(settings, qr_buffer.store_scan)
+    qr_buffer = QRBuffer(
+        settings.ack_timeout_ms,
+        fresh_ms=settings.qr_fresh_ms,
+        ttl_ms=settings.qr_ttl_ms,
+    )
+    log.info("[BUF] QR_FRESH_MS=%d QR_TTL_MS=%d", settings.qr_fresh_ms, settings.qr_ttl_ms)
+    scanner = CameraScanner(settings, qr_buffer.store_scan, on_seen=qr_buffer.mark_seen)
 
     try:
         scanner.start()

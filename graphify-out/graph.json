@@ -9,7 +9,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L1",
       "id": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tools_qr_debug_live_py",
-      "community": 2,
+      "community": 1,
       "norm_label": "qr_debug_live.py"
     },
     {
@@ -18,7 +18,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L47",
       "id": "qr_debug_live_locatingdecoder",
-      "community": 2,
+      "community": 1,
       "norm_label": "_locatingdecoder"
     },
     {
@@ -27,7 +27,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L54",
       "id": "qr_debug_live_locatingdecoder_init",
-      "community": 2,
+      "community": 1,
       "norm_label": ".__init__()"
     },
     {
@@ -36,7 +36,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L68",
       "id": "qr_debug_live_locatingdecoder_call",
-      "community": 4,
+      "community": 1,
       "norm_label": ".__call__()"
     },
     {
@@ -45,7 +45,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L89",
       "id": "qr_debug_live_meter",
-      "community": 2,
+      "community": 1,
       "norm_label": "meter"
     },
     {
@@ -54,7 +54,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L92",
       "id": "qr_debug_live_meter_init",
-      "community": 2,
+      "community": 1,
       "norm_label": ".__init__()"
     },
     {
@@ -63,7 +63,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L96",
       "id": "qr_debug_live_meter_add",
-      "community": 2,
+      "community": 1,
       "norm_label": ".add()"
     },
     {
@@ -72,7 +72,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L101",
       "id": "qr_debug_live_fps",
-      "community": 2,
+      "community": 1,
       "norm_label": "fps()"
     },
     {
@@ -81,7 +81,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L107",
       "id": "qr_debug_live_read_rate",
-      "community": 2,
+      "community": 1,
       "norm_label": "read_rate()"
     },
     {
@@ -90,7 +90,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L111",
       "id": "qr_debug_live_render",
-      "community": 2,
+      "community": 1,
       "norm_label": "_render()"
     },
     {
@@ -99,7 +99,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L141",
       "id": "qr_debug_live_framestore",
-      "community": 2,
+      "community": 1,
       "norm_label": "framestore"
     },
     {
@@ -108,7 +108,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L142",
       "id": "qr_debug_live_framestore_init",
-      "community": 2,
+      "community": 1,
       "norm_label": ".__init__()"
     },
     {
@@ -117,7 +117,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L147",
       "id": "qr_debug_live_framestore_update",
-      "community": 2,
+      "community": 1,
       "norm_label": ".update()"
     },
     {
@@ -126,7 +126,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L153",
       "id": "qr_debug_live_framestore_wait_next",
-      "community": 2,
+      "community": 1,
       "norm_label": ".wait_next()"
     },
     {
@@ -135,7 +135,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L160",
       "id": "qr_debug_live_mjpeghandler",
-      "community": 2,
+      "community": 1,
       "norm_label": "mjpeghandler"
     },
     {
@@ -144,7 +144,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L163",
       "id": "qr_debug_live_mjpeghandler_do_get",
-      "community": 2,
+      "community": 1,
       "norm_label": ".do_get()"
     },
     {
@@ -153,7 +153,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L204",
       "id": "qr_debug_live_mjpeghandler_log_message",
-      "community": 2,
+      "community": 1,
       "norm_label": ".log_message()"
     },
     {
@@ -162,7 +162,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L208",
       "id": "qr_debug_live_renderer",
-      "community": 2,
+      "community": 1,
       "norm_label": "renderer"
     },
     {
@@ -171,7 +171,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L219",
       "id": "qr_debug_live_renderer_init",
-      "community": 3,
+      "community": 1,
       "norm_label": ".__init__()"
     },
     {
@@ -180,7 +180,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L234",
       "id": "qr_debug_live_renderer_offer",
-      "community": 2,
+      "community": 1,
       "norm_label": ".offer()"
     },
     {
@@ -189,7 +189,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L239",
       "id": "qr_debug_live_renderer_stop",
-      "community": 2,
+      "community": 1,
       "norm_label": ".stop()"
     },
     {
@@ -198,7 +198,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L245",
       "id": "qr_debug_live_renderer_run",
-      "community": 2,
+      "community": 1,
       "norm_label": "._run()"
     },
     {
@@ -207,7 +207,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L265",
       "id": "qr_debug_live_run_http_server",
-      "community": 2,
+      "community": 1,
       "norm_label": "_run_http_server()"
     },
     {
@@ -216,7 +216,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L279",
       "id": "qr_debug_live_main",
-      "community": 2,
+      "community": 1,
       "norm_label": "main()"
     },
     {
@@ -224,27 +224,27 @@
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L48",
-      "id": "qr_debug_live_rationale_48",
-      "community": 2,
-      "norm_label": "igual que los decodificadores del servicio, pero devuelve tambien el     poligon"
+      "community": 1,
+      "norm_label": "igual que los decodificadores del servicio, pero devuelve tambien el     poligon",
+      "id": "qr_debug_live_rationale_48"
     },
     {
       "label": "fps y porcentaje de lectura sobre los ultimos cuadros decodificados.",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L90",
-      "id": "qr_debug_live_rationale_90",
-      "community": 2,
-      "norm_label": "fps y porcentaje de lectura sobre los ultimos cuadros decodificados."
+      "community": 1,
+      "norm_label": "fps y porcentaje de lectura sobre los ultimos cuadros decodificados.",
+      "id": "qr_debug_live_rationale_90"
     },
     {
       "label": "Dibuja y comprime en su propio hilo el cuadro mas reciente. Si se atrasa,     lo",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py",
       "source_location": "L209",
-      "id": "qr_debug_live_rationale_209",
-      "community": 2,
-      "norm_label": "dibuja y comprime en su propio hilo el cuadro mas reciente. si se atrasa,     lo"
+      "community": 1,
+      "norm_label": "dibuja y comprime en su propio hilo el cuadro mas reciente. si se atrasa,     lo",
+      "id": "qr_debug_live_rationale_209"
     },
     {
       "label": "ble_tester.py",
@@ -252,7 +252,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/ble_tester.py",
       "source_location": "L1",
       "id": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tools_ble_tester_py",
-      "community": 0,
+      "community": 6,
       "norm_label": "ble_tester.py"
     },
     {
@@ -261,7 +261,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/ble_tester.py",
       "source_location": "L18",
       "id": "ble_tester_main",
-      "community": 0,
+      "community": 6,
       "norm_label": "main()"
     },
     {
@@ -279,7 +279,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L1",
       "id": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_polarity_py",
-      "community": 1,
+      "community": 2,
       "norm_label": "test_polarity.py"
     },
     {
@@ -288,7 +288,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L19",
       "id": "test_polarity_invert",
-      "community": 1,
+      "community": 2,
       "norm_label": "invert()"
     },
     {
@@ -297,7 +297,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L25",
       "id": "test_polarity_run_sequential",
-      "community": 1,
+      "community": 2,
       "norm_label": "run_sequential()"
     },
     {
@@ -306,7 +306,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L36",
       "id": "test_polarity_test_normal_label_reads_on_the_first_frame",
-      "community": 1,
+      "community": 2,
       "norm_label": "test_normal_label_reads_on_the_first_frame()"
     },
     {
@@ -315,7 +315,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L40",
       "id": "test_polarity_test_inverted_label_locks_after_one_frame",
-      "community": 1,
+      "community": 2,
       "norm_label": "test_inverted_label_locks_after_one_frame()"
     },
     {
@@ -324,7 +324,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L44",
       "id": "test_polarity_test_empty_frames_alternate_polarity",
-      "community": 1,
+      "community": 2,
       "norm_label": "test_empty_frames_alternate_polarity()"
     },
     {
@@ -333,7 +333,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L53",
       "id": "test_polarity_test_a_miss_in_the_locked_polarity_releases_it",
-      "community": 1,
+      "community": 2,
       "norm_label": "test_a_miss_in_the_locked_polarity_releases_it()"
     },
     {
@@ -342,7 +342,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L62",
       "id": "test_polarity_test_disabled_planner_never_inverts",
-      "community": 1,
+      "community": 2,
       "norm_label": "test_disabled_planner_never_inverts()"
     },
     {
@@ -351,7 +351,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L70",
       "id": "test_polarity_fakedecoder",
-      "community": 1,
+      "community": 2,
       "norm_label": "fakedecoder"
     },
     {
@@ -360,7 +360,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L73",
       "id": "test_polarity_fakedecoder_init",
-      "community": 1,
+      "community": 2,
       "norm_label": ".__init__()"
     },
     {
@@ -369,7 +369,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L81",
       "id": "test_polarity_fakedecoder_call",
-      "community": 1,
+      "community": 2,
       "norm_label": ".__call__()"
     },
     {
@@ -378,7 +378,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L94",
       "id": "test_polarity_drain",
-      "community": 1,
+      "community": 2,
       "norm_label": "drain()"
     },
     {
@@ -387,7 +387,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L105",
       "id": "test_polarity_test_results_come_back_in_capture_order",
-      "community": 1,
+      "community": 2,
       "norm_label": "test_results_come_back_in_capture_order()"
     },
     {
@@ -396,7 +396,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L113",
       "id": "test_polarity_test_workers_decode_in_parallel",
-      "community": 1,
+      "community": 2,
       "norm_label": "test_workers_decode_in_parallel()"
     },
     {
@@ -405,7 +405,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L124",
       "id": "test_polarity_test_each_decoder_serves_one_frame_at_a_time",
-      "community": 1,
+      "community": 2,
       "norm_label": "test_each_decoder_serves_one_frame_at_a_time()"
     },
     {
@@ -414,7 +414,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L135",
       "id": "test_polarity_test_no_frame_is_decoded_twice",
-      "community": 1,
+      "community": 2,
       "norm_label": "test_no_frame_is_decoded_twice()"
     },
     {
@@ -423,7 +423,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L151",
       "id": "test_polarity_test_inverted_label_reads_through_the_pipeline",
-      "community": 1,
+      "community": 2,
       "norm_label": "test_inverted_label_reads_through_the_pipeline()"
     },
     {
@@ -431,63 +431,63 @@
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L1",
-      "id": "test_polarity_rationale_1",
-      "community": 1,
-      "norm_label": "white-on-black labels and parallel decoding.  found in malaysia: an inverted tot"
+      "community": 2,
+      "norm_label": "white-on-black labels and parallel decoding.  found in malaysia: an inverted tot",
+      "id": "test_polarity_rationale_1"
     },
     {
       "label": "One frame at a time, as with a single worker.",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L26",
-      "id": "test_polarity_rationale_26",
-      "community": 1,
-      "norm_label": "one frame at a time, as with a single worker."
+      "community": 2,
+      "norm_label": "one frame at a time, as with a single worker.",
+      "id": "test_polarity_rationale_26"
     },
     {
       "label": "Label gone: go back to looking for either polarity.",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L54",
-      "id": "test_polarity_rationale_54",
-      "community": 1,
-      "norm_label": "label gone: go back to looking for either polarity."
+      "community": 2,
+      "norm_label": "label gone: go back to looking for either polarity.",
+      "id": "test_polarity_rationale_54"
     },
     {
       "label": "Reads one kind of frame; can be made slow for a given frame.",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L71",
-      "id": "test_polarity_rationale_71",
-      "community": 1,
-      "norm_label": "reads one kind of frame; can be made slow for a given frame."
+      "community": 2,
+      "norm_label": "reads one kind of frame; can be made slow for a given frame.",
+      "id": "test_polarity_rationale_71"
     },
     {
       "label": "Frame 'a' is slow and 'b' fast; 'a' must still be reported first.",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L106",
-      "id": "test_polarity_rationale_106",
-      "community": 1,
-      "norm_label": "frame 'a' is slow and 'b' fast; 'a' must still be reported first."
+      "community": 2,
+      "norm_label": "frame 'a' is slow and 'b' fast; 'a' must still be reported first.",
+      "id": "test_polarity_rationale_106"
     },
     {
       "label": "OpenCV's detector is not thread-safe: never share one across workers.",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L125",
-      "id": "test_polarity_rationale_125",
-      "community": 1,
-      "norm_label": "opencv's detector is not thread-safe: never share one across workers."
+      "community": 2,
+      "norm_label": "opencv's detector is not thread-safe: never share one across workers.",
+      "id": "test_polarity_rationale_125"
     },
     {
       "label": "Inversion replaces a decode, never adds one: empty frames stay cheap.",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_polarity.py",
       "source_location": "L136",
-      "id": "test_polarity_rationale_136",
-      "community": 1,
-      "norm_label": "inversion replaces a decode, never adds one: empty frames stay cheap."
+      "community": 2,
+      "norm_label": "inversion replaces a decode, never adds one: empty frames stay cheap.",
+      "id": "test_polarity_rationale_136"
     },
     {
       "label": "test_scan_gate.py",
@@ -522,7 +522,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
       "source_location": "L1",
       "id": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
-      "community": 0,
+      "community": 3,
       "norm_label": "test_qr_buffer.py"
     },
     {
@@ -531,7 +531,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
       "source_location": "L4",
       "id": "test_qr_buffer_test_request_without_qr_returns_no_qr",
-      "community": 0,
+      "community": 3,
       "norm_label": "test_request_without_qr_returns_no_qr()"
     },
     {
@@ -540,8 +540,107 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
       "source_location": "L9",
       "id": "test_qr_buffer_test_ack_clears_only_after_send",
-      "community": 0,
+      "community": 3,
       "norm_label": "test_ack_clears_only_after_send()"
+    },
+    {
+      "label": "FakeClock",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L18",
+      "id": "test_qr_buffer_fakeclock",
+      "community": 3,
+      "norm_label": "fakeclock"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L19",
+      "id": "test_qr_buffer_fakeclock_init",
+      "community": 3,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".__call__()",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L22",
+      "id": "test_qr_buffer_fakeclock_call",
+      "community": 3,
+      "norm_label": ".__call__()"
+    },
+    {
+      "label": "test_stale_qr_is_withheld_until_seen_again()",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L26",
+      "id": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "community": 3,
+      "norm_label": "test_stale_qr_is_withheld_until_seen_again()"
+    },
+    {
+      "label": "test_new_tote_replaces_stale_one()",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L39",
+      "id": "test_qr_buffer_test_new_tote_replaces_stale_one",
+      "community": 3,
+      "norm_label": "test_new_tote_replaces_stale_one()"
+    },
+    {
+      "label": "test_continuous_sightings_keep_qr_fresh()",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L49",
+      "id": "test_qr_buffer_test_continuous_sightings_keep_qr_fresh",
+      "community": 3,
+      "norm_label": "test_continuous_sightings_keep_qr_fresh()"
+    },
+    {
+      "label": "test_sighting_of_other_code_does_not_refresh()",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L59",
+      "id": "test_qr_buffer_test_sighting_of_other_code_does_not_refresh",
+      "community": 3,
+      "norm_label": "test_sighting_of_other_code_does_not_refresh()"
+    },
+    {
+      "label": "test_ttl_drops_unseen_qr()",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L68",
+      "id": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "community": 3,
+      "norm_label": "test_ttl_drops_unseen_qr()"
+    },
+    {
+      "label": "test_ttl_does_not_drop_qr_awaiting_ack()",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L82",
+      "id": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "community": 3,
+      "norm_label": "test_ttl_does_not_drop_qr_awaiting_ack()"
+    },
+    {
+      "label": "test_guards_off_keep_old_behaviour()",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L92",
+      "id": "test_qr_buffer_test_guards_off_keep_old_behaviour",
+      "community": 3,
+      "norm_label": "test_guards_off_keep_old_behaviour()"
+    },
+    {
+      "label": "Nov 17 14:20: T011 left the station unused; the next tote got its ID.",
+      "file_type": "rationale",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L27",
+      "id": "test_qr_buffer_rationale_27",
+      "community": 3,
+      "norm_label": "nov 17 14:20: t011 left the station unused; the next tote got its id."
     },
     {
       "label": "test_decode_frame.py",
@@ -674,36 +773,36 @@
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_decode_frame.py",
       "source_location": "L1",
-      "id": "test_decode_frame_rationale_1",
       "community": 4,
-      "norm_label": "guards against the opencv failure seen on the plant pi: detectanddecodemulti rai"
+      "norm_label": "guards against the opencv failure seen on the plant pi: detectanddecodemulti rai",
+      "id": "test_decode_frame_rationale_1"
     },
     {
       "label": "The expensive multi pass must not run unless it was asked for.",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_decode_frame.py",
       "source_location": "L34",
-      "id": "test_decode_frame_rationale_34",
       "community": 4,
-      "norm_label": "the expensive multi pass must not run unless it was asked for."
+      "norm_label": "the expensive multi pass must not run unless it was asked for.",
+      "id": "test_decode_frame_rationale_34"
     },
     {
       "label": "A Pi missing libzbar must still scan, just slower.",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_decode_frame.py",
       "source_location": "L81",
-      "id": "test_decode_frame_rationale_81",
       "community": 4,
-      "norm_label": "a pi missing libzbar must still scan, just slower."
+      "norm_label": "a pi missing libzbar must still scan, just slower.",
+      "id": "test_decode_frame_rationale_81"
     },
     {
       "label": "A site that chose zbar should find out at boot, not run 3x slower.",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_decode_frame.py",
       "source_location": "L96",
-      "id": "test_decode_frame_rationale_96",
       "community": 4,
-      "norm_label": "a site that chose zbar should find out at boot, not run 3x slower."
+      "norm_label": "a site that chose zbar should find out at boot, not run 3x slower.",
+      "id": "test_decode_frame_rationale_96"
     },
     {
       "label": "qr_buffer.py",
@@ -718,7 +817,7 @@
       "label": "BufferSnapshot",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L12",
+      "source_location": "L16",
       "id": "qr_buffer_buffersnapshot",
       "community": 0,
       "norm_label": "buffersnapshot"
@@ -727,73 +826,145 @@
       "label": "QRBuffer",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L18",
+      "source_location": "L23",
       "id": "qr_buffer_qrbuffer",
-      "community": 0,
+      "community": 3,
       "norm_label": "qrbuffer"
     },
     {
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L19",
+      "source_location": "L39",
       "id": "qr_buffer_qrbuffer_init",
-      "community": 0,
+      "community": 3,
       "norm_label": ".__init__()"
     },
     {
       "label": ".store_scan()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L27",
+      "source_location": "L57",
       "id": "qr_buffer_qrbuffer_store_scan",
-      "community": 0,
+      "community": 3,
       "norm_label": ".store_scan()"
+    },
+    {
+      "label": ".mark_seen()",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L70",
+      "id": "qr_buffer_qrbuffer_mark_seen",
+      "community": 3,
+      "norm_label": ".mark_seen()"
     },
     {
       "label": ".current_value()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L39",
+      "source_location": "L79",
       "id": "qr_buffer_qrbuffer_current_value",
-      "community": 0,
+      "community": 3,
       "norm_label": ".current_value()"
     },
     {
       "label": ".request_payload()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L45",
+      "source_location": "L87",
       "id": "qr_buffer_qrbuffer_request_payload",
-      "community": 0,
+      "community": 3,
       "norm_label": ".request_payload()"
     },
     {
       "label": ".acknowledge()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L53",
+      "source_location": "L103",
       "id": "qr_buffer_qrbuffer_acknowledge",
-      "community": 0,
+      "community": 3,
       "norm_label": ".acknowledge()"
     },
     {
       "label": ".rearm_if_timed_out()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L63",
+      "source_location": "L111",
       "id": "qr_buffer_qrbuffer_rearm_if_timed_out",
-      "community": 0,
+      "community": 3,
       "norm_label": ".rearm_if_timed_out()"
+    },
+    {
+      "label": ".expire()",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L123",
+      "id": "qr_buffer_qrbuffer_expire",
+      "community": 3,
+      "norm_label": ".expire()"
     },
     {
       "label": ".snapshot()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L75",
+      "source_location": "L128",
       "id": "qr_buffer_qrbuffer_snapshot",
       "community": 0,
       "norm_label": ".snapshot()"
+    },
+    {
+      "label": "._is_fresh_locked()",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L137",
+      "id": "qr_buffer_qrbuffer_is_fresh_locked",
+      "community": 3,
+      "norm_label": "._is_fresh_locked()"
+    },
+    {
+      "label": "._expire_locked()",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L140",
+      "id": "qr_buffer_qrbuffer_expire_locked",
+      "community": 3,
+      "norm_label": "._expire_locked()"
+    },
+    {
+      "label": "._clear_locked()",
+      "file_type": "code",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L152",
+      "id": "qr_buffer_qrbuffer_clear_locked",
+      "community": 3,
+      "norm_label": "._clear_locked()"
+    },
+    {
+      "label": "Holds the last QR the camera read until the ESP32 confirms it with ACK.      Two",
+      "file_type": "rationale",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L24",
+      "id": "qr_buffer_rationale_24",
+      "community": 3,
+      "norm_label": "holds the last qr the camera read until the esp32 confirms it with ack.      two"
+    },
+    {
+      "label": "Called on every decoded frame: refreshes the buffered code's sighting time.",
+      "file_type": "rationale",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L71",
+      "id": "qr_buffer_rationale_71",
+      "community": 3,
+      "norm_label": "called on every decoded frame: refreshes the buffered code's sighting time."
+    },
+    {
+      "label": "Drops the buffered QR if its TTL ran out. Returns True when it did.",
+      "file_type": "rationale",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L124",
+      "id": "qr_buffer_rationale_124",
+      "community": 3,
+      "norm_label": "drops the buffered qr if its ttl ran out. returns true when it did."
     },
     {
       "label": "config.py",
@@ -801,7 +972,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/config.py",
       "source_location": "L1",
       "id": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_src_rspi_qr_ble_config_py",
-      "community": 3,
+      "community": 0,
       "norm_label": "config.py"
     },
     {
@@ -810,7 +981,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/config.py",
       "source_location": "L7",
       "id": "config_env_int",
-      "community": 3,
+      "community": 0,
       "norm_label": "_env_int()"
     },
     {
@@ -819,7 +990,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/config.py",
       "source_location": "L14",
       "id": "config_env_bool",
-      "community": 3,
+      "community": 0,
       "norm_label": "_env_bool()"
     },
     {
@@ -828,7 +999,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/config.py",
       "source_location": "L22",
       "id": "config_settings",
-      "community": 2,
+      "community": 5,
       "norm_label": "settings"
     },
     {
@@ -837,7 +1008,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/scan_gate.py",
       "source_location": "L1",
       "id": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_src_rspi_qr_ble_scan_gate_py",
-      "community": 3,
+      "community": 5,
       "norm_label": "scan_gate.py"
     },
     {
@@ -872,9 +1043,9 @@
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/scan_gate.py",
       "source_location": "L8",
-      "id": "scan_gate_rationale_8",
       "community": 5,
-      "norm_label": "emit a qr value only on a new sighting edge.      a camera can decode the same q"
+      "norm_label": "emit a qr value only on a new sighting edge.      a camera can decode the same q",
+      "id": "scan_gate_rationale_8"
     },
     {
       "label": "camera_scanner.py",
@@ -882,7 +1053,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L1",
       "id": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_src_rspi_qr_ble_camera_scanner_py",
-      "community": 3,
+      "community": 4,
       "norm_label": "camera_scanner.py"
     },
     {
@@ -891,7 +1062,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L18",
       "id": "camera_scanner_cameraunavailableerror",
-      "community": 3,
+      "community": 1,
       "norm_label": "cameraunavailableerror"
     },
     {
@@ -900,7 +1071,7 @@
       "source_file": "",
       "source_location": "",
       "id": "runtimeerror",
-      "community": 4,
+      "community": 0,
       "norm_label": "runtimeerror"
     },
     {
@@ -954,7 +1125,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L78",
       "id": "camera_scanner_opencvdecoder",
-      "community": 3,
+      "community": 4,
       "norm_label": "_opencvdecoder"
     },
     {
@@ -963,7 +1134,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L79",
       "id": "camera_scanner_opencvdecoder_init",
-      "community": 3,
+      "community": 4,
       "norm_label": ".__init__()"
     },
     {
@@ -972,7 +1143,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L86",
       "id": "camera_scanner_opencvdecoder_call",
-      "community": 3,
+      "community": 4,
       "norm_label": ".__call__()"
     },
     {
@@ -981,7 +1152,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L90",
       "id": "camera_scanner_invert",
-      "community": 3,
+      "community": 4,
       "norm_label": "_invert()"
     },
     {
@@ -990,7 +1161,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L96",
       "id": "camera_scanner_polarityplanner",
-      "community": 1,
+      "community": 2,
       "norm_label": "polarityplanner"
     },
     {
@@ -999,7 +1170,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L108",
       "id": "camera_scanner_polarityplanner_init",
-      "community": 1,
+      "community": 2,
       "norm_label": ".__init__()"
     },
     {
@@ -1008,7 +1179,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L113",
       "id": "camera_scanner_polarityplanner_plan",
-      "community": 1,
+      "community": 2,
       "norm_label": ".plan()"
     },
     {
@@ -1017,7 +1188,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L122",
       "id": "camera_scanner_polarityplanner_report",
-      "community": 1,
+      "community": 2,
       "norm_label": ".report()"
     },
     {
@@ -1026,7 +1197,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L129",
       "id": "camera_scanner_decodepipeline",
-      "community": 1,
+      "community": 2,
       "norm_label": "decodepipeline"
     },
     {
@@ -1035,7 +1206,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L143",
       "id": "camera_scanner_decodepipeline_init",
-      "community": 1,
+      "community": 2,
       "norm_label": ".__init__()"
     },
     {
@@ -1044,7 +1215,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L155",
       "id": "camera_scanner_decodepipeline_decode",
-      "community": 3,
+      "community": 4,
       "norm_label": "._decode()"
     },
     {
@@ -1053,7 +1224,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L162",
       "id": "camera_scanner_decodepipeline_feed",
-      "community": 1,
+      "community": 2,
       "norm_label": ".feed()"
     },
     {
@@ -1062,7 +1233,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L179",
       "id": "camera_scanner_decodepipeline_close",
-      "community": 1,
+      "community": 2,
       "norm_label": ".close()"
     },
     {
@@ -1071,7 +1242,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L184",
       "id": "camera_scanner_camerascanner",
-      "community": 3,
+      "community": 4,
       "norm_label": "camerascanner"
     },
     {
@@ -1087,52 +1258,52 @@
       "label": ".start()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L192",
+      "source_location": "L200",
       "id": "camera_scanner_camerascanner_start",
-      "community": 3,
+      "community": 1,
       "norm_label": ".start()"
     },
     {
       "label": ".stop()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L198",
+      "source_location": "L206",
       "id": "camera_scanner_camerascanner_stop",
-      "community": 3,
+      "community": 0,
       "norm_label": ".stop()"
     },
     {
       "label": "._run()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L210",
+      "source_location": "L218",
       "id": "camera_scanner_camerascanner_run",
-      "community": 3,
+      "community": 5,
       "norm_label": "._run()"
     },
     {
       "label": "._run_camera_loop()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L238",
+      "source_location": "L246",
       "id": "camera_scanner_camerascanner_run_camera_loop",
-      "community": 1,
+      "community": 2,
       "norm_label": "._run_camera_loop()"
     },
     {
       "label": "._open_capture()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L267",
+      "source_location": "L277",
       "id": "camera_scanner_camerascanner_open_capture",
-      "community": 3,
+      "community": 1,
       "norm_label": "._open_capture()"
     },
     {
       "label": "_decode_frame()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L273",
+      "source_location": "L283",
       "id": "camera_scanner_decode_frame",
       "community": 4,
       "norm_label": "_decode_frame()"
@@ -1141,72 +1312,72 @@
       "label": "_Picamera2Capture",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L314",
+      "source_location": "L324",
       "id": "camera_scanner_picamera2capture",
-      "community": 3,
+      "community": 1,
       "norm_label": "_picamera2capture"
     },
     {
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L315",
+      "source_location": "L325",
       "id": "camera_scanner_picamera2capture_init",
-      "community": 3,
+      "community": 1,
       "norm_label": ".__init__()"
     },
     {
       "label": ".read()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L334",
+      "source_location": "L344",
       "id": "camera_scanner_picamera2capture_read",
-      "community": 3,
+      "community": 1,
       "norm_label": ".read()"
     },
     {
       "label": ".close()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L338",
+      "source_location": "L348",
       "id": "camera_scanner_picamera2capture_close",
-      "community": 3,
+      "community": 0,
       "norm_label": ".close()"
     },
     {
       "label": "_OpenCVCapture",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L350",
+      "source_location": "L360",
       "id": "camera_scanner_opencvcapture",
-      "community": 2,
+      "community": 1,
       "norm_label": "_opencvcapture"
     },
     {
       "label": ".__init__()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L351",
+      "source_location": "L361",
       "id": "camera_scanner_opencvcapture_init",
-      "community": 3,
+      "community": 1,
       "norm_label": ".__init__()"
     },
     {
       "label": ".read()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L360",
+      "source_location": "L370",
       "id": "camera_scanner_opencvcapture_read",
-      "community": 2,
+      "community": 1,
       "norm_label": ".read()"
     },
     {
       "label": ".close()",
       "file_type": "code",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L366",
+      "source_location": "L376",
       "id": "camera_scanner_opencvcapture_close",
-      "community": 1,
+      "community": 2,
       "norm_label": ".close()"
     },
     {
@@ -1214,70 +1385,70 @@
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L27",
-      "id": "camera_scanner_rationale_27",
-      "community": 4,
-      "norm_label": "returns `decode(frame) -> code | none`.      \"auto\" prefers zbar and quietly fal"
+      "community": 5,
+      "norm_label": "returns `decode(frame) -> code | none`.      \"auto\" prefers zbar and quietly fal",
+      "id": "camera_scanner_rationale_27"
     },
     {
       "label": "zbar, fed a grayscale frame \u2014 measured 56 ms vs 73 ms on colour.",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L56",
-      "id": "camera_scanner_rationale_56",
       "community": 5,
-      "norm_label": "zbar, fed a grayscale frame \u2014 measured 56 ms vs 73 ms on colour."
+      "norm_label": "zbar, fed a grayscale frame \u2014 measured 56 ms vs 73 ms on colour.",
+      "id": "camera_scanner_rationale_56"
     },
     {
       "label": "Decides which polarity each frame is decoded in, so white-on-black labels     re",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L97",
-      "id": "camera_scanner_rationale_97",
       "community": 5,
-      "norm_label": "decides which polarity each frame is decoded in, so white-on-black labels     re"
+      "norm_label": "decides which polarity each frame is decoded in, so white-on-black labels     re",
+      "id": "camera_scanner_rationale_97"
     },
     {
       "label": "True when the next frame should be decoded inverted.",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L114",
-      "id": "camera_scanner_rationale_114",
       "community": 5,
-      "norm_label": "true when the next frame should be decoded inverted."
+      "norm_label": "true when the next frame should be decoded inverted.",
+      "id": "camera_scanner_rationale_114"
     },
     {
       "label": "Decodes frames on several threads and hands results back in capture order.",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L130",
-      "id": "camera_scanner_rationale_130",
-      "community": 1,
-      "norm_label": "decodes frames on several threads and hands results back in capture order."
+      "community": 5,
+      "norm_label": "decodes frames on several threads and hands results back in capture order.",
+      "id": "camera_scanner_rationale_130"
     },
     {
       "label": "Queues a frame and returns, oldest first, every result that is ready.         Bl",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L163",
-      "id": "camera_scanner_rationale_163",
-      "community": 1,
-      "norm_label": "queues a frame and returns, oldest first, every result that is ready.         bl"
+      "community": 5,
+      "norm_label": "queues a frame and returns, oldest first, every result that is ready.         bl",
+      "id": "camera_scanner_rationale_163"
     },
     {
       "label": "Keeps trying. A camera that is unplugged, still enumerating at boot, or",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L211",
-      "id": "camera_scanner_rationale_211",
-      "community": 3,
+      "source_location": "L219",
+      "id": "camera_scanner_rationale_219",
+      "community": 5,
       "norm_label": "keeps trying. a camera that is unplugged, still enumerating at boot, or"
     },
     {
       "label": "Decodes at most one symbol per frame.          The multi-symbol pass is opt-in b",
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L274",
-      "id": "camera_scanner_rationale_274",
+      "source_location": "L284",
+      "id": "camera_scanner_rationale_284",
       "community": 5,
       "norm_label": "decodes at most one symbol per frame.          the multi-symbol pass is opt-in b"
     },
@@ -1295,9 +1466,9 @@
       "file_type": "rationale",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/__init__.py",
       "source_location": "L1",
-      "id": "init_rationale_1",
       "community": 7,
-      "norm_label": "qr camera reader over ble for raspberry pi zero 2."
+      "norm_label": "qr camera reader over ble for raspberry pi zero 2.",
+      "id": "init_rationale_1"
     },
     {
       "label": "ble_gatt_server.py",
@@ -1314,7 +1485,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L23",
       "id": "ble_gatt_server_to_dbus_bytes",
-      "community": 0,
+      "community": 6,
       "norm_label": "_to_dbus_bytes()"
     },
     {
@@ -1359,7 +1530,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L41",
       "id": "ble_gatt_server_application",
-      "community": 6,
+      "community": 0,
       "norm_label": "application"
     },
     {
@@ -1368,7 +1539,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L42",
       "id": "ble_gatt_server_application_init",
-      "community": 6,
+      "community": 0,
       "norm_label": ".__init__()"
     },
     {
@@ -1377,7 +1548,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L47",
       "id": "ble_gatt_server_application_get_path",
-      "community": 6,
+      "community": 0,
       "norm_label": ".get_path()"
     },
     {
@@ -1386,7 +1557,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L52",
       "id": "ble_gatt_server_application_add_service",
-      "community": 6,
+      "community": 0,
       "norm_label": ".add_service()"
     },
     {
@@ -1395,7 +1566,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L55",
       "id": "ble_gatt_server_application_get_managed_objects",
-      "community": 6,
+      "community": 0,
       "norm_label": ".get_managed_objects()"
     },
     {
@@ -1476,7 +1647,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L105",
       "id": "ble_gatt_server_characteristic_get_properties",
-      "community": 6,
+      "community": 0,
       "norm_label": ".get_properties()"
     },
     {
@@ -1494,7 +1665,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L120",
       "id": "ble_gatt_server_qrdatacharacteristic",
-      "community": 0,
+      "community": 6,
       "norm_label": "qrdatacharacteristic"
     },
     {
@@ -1503,7 +1674,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L121",
       "id": "ble_gatt_server_qrdatacharacteristic_init",
-      "community": 0,
+      "community": 6,
       "norm_label": ".__init__()"
     },
     {
@@ -1512,7 +1683,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L127",
       "id": "ble_gatt_server_qrdatacharacteristic_set_value",
-      "community": 0,
+      "community": 6,
       "norm_label": ".set_value()"
     },
     {
@@ -1521,7 +1692,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L130",
       "id": "ble_gatt_server_qrdatacharacteristic_read_value",
-      "community": 0,
+      "community": 6,
       "norm_label": ".read_value()"
     },
     {
@@ -1530,7 +1701,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L135",
       "id": "ble_gatt_server_qrdatacharacteristic_start_notify",
-      "community": 0,
+      "community": 6,
       "norm_label": ".start_notify()"
     },
     {
@@ -1539,7 +1710,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L141",
       "id": "ble_gatt_server_qrdatacharacteristic_stop_notify",
-      "community": 0,
+      "community": 6,
       "norm_label": ".stop_notify()"
     },
     {
@@ -1548,7 +1719,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L145",
       "id": "ble_gatt_server_qrdatacharacteristic_notify_value",
-      "community": 0,
+      "community": 6,
       "norm_label": ".notify_value()"
     },
     {
@@ -1557,7 +1728,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L152",
       "id": "ble_gatt_server_qrdatacharacteristic_properties_changed",
-      "community": 0,
+      "community": 6,
       "norm_label": ".properties_changed()"
     },
     {
@@ -1584,7 +1755,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L170",
       "id": "ble_gatt_server_qrrequestcharacteristic_write_value",
-      "community": 0,
+      "community": 3,
       "norm_label": ".write_value()"
     },
     {
@@ -1611,7 +1782,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L209",
       "id": "ble_gatt_server_advertisement",
-      "community": 6,
+      "community": 0,
       "norm_label": "advertisement"
     },
     {
@@ -1620,7 +1791,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L212",
       "id": "ble_gatt_server_advertisement_init",
-      "community": 6,
+      "community": 0,
       "norm_label": ".__init__()"
     },
     {
@@ -1629,7 +1800,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L219",
       "id": "ble_gatt_server_advertisement_get_properties",
-      "community": 6,
+      "community": 0,
       "norm_label": ".get_properties()"
     },
     {
@@ -1638,7 +1809,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L230",
       "id": "ble_gatt_server_advertisement_get_path",
-      "community": 6,
+      "community": 0,
       "norm_label": ".get_path()"
     },
     {
@@ -1647,7 +1818,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L236",
       "id": "ble_gatt_server_find_adapter",
-      "community": 4,
+      "community": 0,
       "norm_label": "_find_adapter()"
     },
     {
@@ -1674,7 +1845,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L256",
       "id": "ble_gatt_server_bleserver_run",
-      "community": 4,
+      "community": 0,
       "norm_label": ".run()"
     },
     {
@@ -1683,7 +1854,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/app.py",
       "source_location": "L1",
       "id": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_src_rspi_qr_ble_app_py",
-      "community": 3,
+      "community": 0,
       "norm_label": "app.py"
     },
     {
@@ -1692,7 +1863,7 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/app.py",
       "source_location": "L12",
       "id": "app_main",
-      "community": 3,
+      "community": 0,
       "norm_label": "main()"
     },
     {
@@ -1701,8 +1872,26 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/__main__.py",
       "source_location": "L1",
       "id": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_src_rspi_qr_ble_main_py",
-      "community": 3,
+      "community": 0,
       "norm_label": "__main__.py"
+    },
+    {
+      "label": "Keeps trying. A camera that is unplugged, still enumerating at boot, or",
+      "file_type": "rationale",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L211",
+      "community": 5,
+      "norm_label": "keeps trying. a camera that is unplugged, still enumerating at boot, or",
+      "id": "camera_scanner_rationale_211"
+    },
+    {
+      "label": "Decodes at most one symbol per frame.          The multi-symbol pass is opt-in b",
+      "file_type": "rationale",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L274",
+      "community": 5,
+      "norm_label": "decodes at most one symbol per frame.          the multi-symbol pass is opt-in b",
+      "id": "camera_scanner_rationale_274"
     }
   ],
   "links": [
@@ -1882,9 +2071,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_locatingdecoder",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_locatingdecoder",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -1894,9 +2083,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_locatingdecoder",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_locatingdecoder",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "uses",
@@ -1906,9 +2095,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_locatingdecoder",
       "_tgt": "config_settings",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_locatingdecoder",
-      "target": "config_settings",
-      "confidence_score": 0.5
+      "target": "config_settings"
     },
     {
       "relation": "calls",
@@ -1978,9 +2167,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_meter",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_meter",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -1990,9 +2179,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_meter",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_meter",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "uses",
@@ -2002,9 +2191,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_meter",
       "_tgt": "config_settings",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_meter",
-      "target": "config_settings",
-      "confidence_score": 0.5
+      "target": "config_settings"
     },
     {
       "relation": "calls",
@@ -2086,9 +2275,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_framestore",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_framestore",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -2098,9 +2287,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_framestore",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_framestore",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "uses",
@@ -2110,9 +2299,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_framestore",
       "_tgt": "config_settings",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_framestore",
-      "target": "config_settings",
-      "confidence_score": 0.5
+      "target": "config_settings"
     },
     {
       "relation": "calls",
@@ -2170,9 +2359,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_mjpeghandler",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_mjpeghandler",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -2182,9 +2371,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_mjpeghandler",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_mjpeghandler",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "uses",
@@ -2194,9 +2383,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_mjpeghandler",
       "_tgt": "config_settings",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_mjpeghandler",
-      "target": "config_settings",
-      "confidence_score": 0.5
+      "target": "config_settings"
     },
     {
       "relation": "method",
@@ -2278,9 +2467,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_renderer",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_renderer",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -2290,9 +2479,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_renderer",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_renderer",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "uses",
@@ -2302,9 +2491,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_renderer",
       "_tgt": "config_settings",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_renderer",
-      "target": "config_settings",
-      "confidence_score": 0.5
+      "target": "config_settings"
     },
     {
       "relation": "calls",
@@ -2470,9 +2659,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_rationale_48",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_rationale_48",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -2482,9 +2671,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_rationale_48",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_rationale_48",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "uses",
@@ -2494,9 +2683,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_rationale_48",
       "_tgt": "config_settings",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_rationale_48",
-      "target": "config_settings",
-      "confidence_score": 0.5
+      "target": "config_settings"
     },
     {
       "relation": "uses",
@@ -2506,9 +2695,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_rationale_90",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_rationale_90",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -2518,9 +2707,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_rationale_90",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_rationale_90",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "uses",
@@ -2530,9 +2719,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_rationale_90",
       "_tgt": "config_settings",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_rationale_90",
-      "target": "config_settings",
-      "confidence_score": 0.5
+      "target": "config_settings"
     },
     {
       "relation": "uses",
@@ -2542,9 +2731,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_rationale_209",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_rationale_209",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -2554,9 +2743,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_rationale_209",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_rationale_209",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "uses",
@@ -2566,9 +2755,9 @@
       "weight": 0.8,
       "_src": "qr_debug_live_rationale_209",
       "_tgt": "config_settings",
+      "confidence_score": 0.5,
       "source": "qr_debug_live_rationale_209",
-      "target": "config_settings",
-      "confidence_score": 0.5
+      "target": "config_settings"
     },
     {
       "relation": "contains",
@@ -3094,9 +3283,9 @@
       "weight": 0.8,
       "_src": "test_polarity_fakedecoder",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "test_polarity_fakedecoder",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -3106,9 +3295,9 @@
       "weight": 0.8,
       "_src": "test_polarity_fakedecoder",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "test_polarity_fakedecoder",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "calls",
@@ -3370,9 +3559,9 @@
       "weight": 0.8,
       "_src": "test_polarity_rationale_1",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "test_polarity_rationale_1",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -3382,9 +3571,9 @@
       "weight": 0.8,
       "_src": "test_polarity_rationale_1",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "test_polarity_rationale_1",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "uses",
@@ -3394,9 +3583,9 @@
       "weight": 0.8,
       "_src": "test_polarity_rationale_26",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "test_polarity_rationale_26",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -3406,9 +3595,9 @@
       "weight": 0.8,
       "_src": "test_polarity_rationale_26",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "test_polarity_rationale_26",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "uses",
@@ -3418,9 +3607,9 @@
       "weight": 0.8,
       "_src": "test_polarity_rationale_54",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "test_polarity_rationale_54",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -3430,9 +3619,9 @@
       "weight": 0.8,
       "_src": "test_polarity_rationale_54",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "test_polarity_rationale_54",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "uses",
@@ -3442,9 +3631,9 @@
       "weight": 0.8,
       "_src": "test_polarity_rationale_71",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "test_polarity_rationale_71",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -3454,9 +3643,9 @@
       "weight": 0.8,
       "_src": "test_polarity_rationale_71",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "test_polarity_rationale_71",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "uses",
@@ -3466,9 +3655,9 @@
       "weight": 0.8,
       "_src": "test_polarity_rationale_106",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "test_polarity_rationale_106",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -3478,9 +3667,9 @@
       "weight": 0.8,
       "_src": "test_polarity_rationale_106",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "test_polarity_rationale_106",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "uses",
@@ -3490,9 +3679,9 @@
       "weight": 0.8,
       "_src": "test_polarity_rationale_125",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "test_polarity_rationale_125",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -3502,9 +3691,9 @@
       "weight": 0.8,
       "_src": "test_polarity_rationale_125",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "test_polarity_rationale_125",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "uses",
@@ -3514,9 +3703,9 @@
       "weight": 0.8,
       "_src": "test_polarity_rationale_136",
       "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
       "source": "test_polarity_rationale_136",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decodepipeline"
     },
     {
       "relation": "uses",
@@ -3526,9 +3715,9 @@
       "weight": 0.8,
       "_src": "test_polarity_rationale_136",
       "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
       "source": "test_polarity_rationale_136",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_polarityplanner"
     },
     {
       "relation": "contains",
@@ -3627,6 +3816,102 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_src": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "_tgt": "test_qr_buffer_fakeclock",
+      "source": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "target": "test_qr_buffer_fakeclock",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_src": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "_tgt": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "source": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "target": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_src": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "_tgt": "test_qr_buffer_test_new_tote_replaces_stale_one",
+      "source": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "target": "test_qr_buffer_test_new_tote_replaces_stale_one",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L49",
+      "weight": 1.0,
+      "_src": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "_tgt": "test_qr_buffer_test_continuous_sightings_keep_qr_fresh",
+      "source": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "target": "test_qr_buffer_test_continuous_sightings_keep_qr_fresh",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_src": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "_tgt": "test_qr_buffer_test_sighting_of_other_code_does_not_refresh",
+      "source": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "target": "test_qr_buffer_test_sighting_of_other_code_does_not_refresh",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L68",
+      "weight": 1.0,
+      "_src": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "_tgt": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "source": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "target": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "_src": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "_tgt": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "source": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "target": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L92",
+      "weight": 1.0,
+      "_src": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "_tgt": "test_qr_buffer_test_guards_off_keep_old_behaviour",
+      "source": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_tests_test_qr_buffer_py",
+      "target": "test_qr_buffer_test_guards_off_keep_old_behaviour",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "calls",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
@@ -3709,6 +3994,522 @@
       "_tgt": "qr_buffer_qrbuffer_current_value",
       "source": "test_qr_buffer_test_ack_clears_only_after_send",
       "target": "qr_buffer_qrbuffer_current_value"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_fakeclock",
+      "_tgt": "test_qr_buffer_fakeclock_init",
+      "source": "test_qr_buffer_fakeclock",
+      "target": "test_qr_buffer_fakeclock_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_fakeclock",
+      "_tgt": "test_qr_buffer_fakeclock_call",
+      "source": "test_qr_buffer_fakeclock",
+      "target": "test_qr_buffer_fakeclock_call",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "_tgt": "test_qr_buffer_fakeclock",
+      "source": "test_qr_buffer_fakeclock",
+      "target": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_new_tote_replaces_stale_one",
+      "_tgt": "test_qr_buffer_fakeclock",
+      "source": "test_qr_buffer_fakeclock",
+      "target": "test_qr_buffer_test_new_tote_replaces_stale_one",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_continuous_sightings_keep_qr_fresh",
+      "_tgt": "test_qr_buffer_fakeclock",
+      "source": "test_qr_buffer_fakeclock",
+      "target": "test_qr_buffer_test_continuous_sightings_keep_qr_fresh",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L60",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_sighting_of_other_code_does_not_refresh",
+      "_tgt": "test_qr_buffer_fakeclock",
+      "source": "test_qr_buffer_fakeclock",
+      "target": "test_qr_buffer_test_sighting_of_other_code_does_not_refresh",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L69",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "_tgt": "test_qr_buffer_fakeclock",
+      "source": "test_qr_buffer_fakeclock",
+      "target": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "_tgt": "test_qr_buffer_fakeclock",
+      "source": "test_qr_buffer_fakeclock",
+      "target": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L93",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_guards_off_keep_old_behaviour",
+      "_tgt": "test_qr_buffer_fakeclock",
+      "source": "test_qr_buffer_fakeclock",
+      "target": "test_qr_buffer_test_guards_off_keep_old_behaviour",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L1",
+      "weight": 0.8,
+      "_src": "test_qr_buffer_fakeclock",
+      "_tgt": "qr_buffer_qrbuffer",
+      "source": "test_qr_buffer_fakeclock",
+      "target": "qr_buffer_qrbuffer",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_rationale_27",
+      "_tgt": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "source": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "target": "test_qr_buffer_rationale_27",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "_tgt": "qr_buffer_qrbuffer",
+      "source": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "target": "qr_buffer_qrbuffer"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "_tgt": "qr_buffer_qrbuffer_store_scan",
+      "source": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "target": "qr_buffer_qrbuffer_store_scan"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "_tgt": "qr_buffer_qrbuffer_request_payload",
+      "source": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "target": "qr_buffer_qrbuffer_request_payload"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "_tgt": "qr_buffer_qrbuffer_acknowledge",
+      "source": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "target": "qr_buffer_qrbuffer_acknowledge"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "_tgt": "qr_buffer_qrbuffer_mark_seen",
+      "source": "test_qr_buffer_test_stale_qr_is_withheld_until_seen_again",
+      "target": "qr_buffer_qrbuffer_mark_seen"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_new_tote_replaces_stale_one",
+      "_tgt": "qr_buffer_qrbuffer",
+      "source": "test_qr_buffer_test_new_tote_replaces_stale_one",
+      "target": "qr_buffer_qrbuffer"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_new_tote_replaces_stale_one",
+      "_tgt": "qr_buffer_qrbuffer_store_scan",
+      "source": "test_qr_buffer_test_new_tote_replaces_stale_one",
+      "target": "qr_buffer_qrbuffer_store_scan"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_new_tote_replaces_stale_one",
+      "_tgt": "qr_buffer_qrbuffer_request_payload",
+      "source": "test_qr_buffer_test_new_tote_replaces_stale_one",
+      "target": "qr_buffer_qrbuffer_request_payload"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_continuous_sightings_keep_qr_fresh",
+      "_tgt": "qr_buffer_qrbuffer",
+      "source": "test_qr_buffer_test_continuous_sightings_keep_qr_fresh",
+      "target": "qr_buffer_qrbuffer"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L52",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_continuous_sightings_keep_qr_fresh",
+      "_tgt": "qr_buffer_qrbuffer_store_scan",
+      "source": "test_qr_buffer_test_continuous_sightings_keep_qr_fresh",
+      "target": "qr_buffer_qrbuffer_store_scan"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_continuous_sightings_keep_qr_fresh",
+      "_tgt": "qr_buffer_qrbuffer_mark_seen",
+      "source": "test_qr_buffer_test_continuous_sightings_keep_qr_fresh",
+      "target": "qr_buffer_qrbuffer_mark_seen"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L56",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_continuous_sightings_keep_qr_fresh",
+      "_tgt": "qr_buffer_qrbuffer_request_payload",
+      "source": "test_qr_buffer_test_continuous_sightings_keep_qr_fresh",
+      "target": "qr_buffer_qrbuffer_request_payload"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L61",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_sighting_of_other_code_does_not_refresh",
+      "_tgt": "qr_buffer_qrbuffer",
+      "source": "test_qr_buffer_test_sighting_of_other_code_does_not_refresh",
+      "target": "qr_buffer_qrbuffer"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_sighting_of_other_code_does_not_refresh",
+      "_tgt": "qr_buffer_qrbuffer_store_scan",
+      "source": "test_qr_buffer_test_sighting_of_other_code_does_not_refresh",
+      "target": "qr_buffer_qrbuffer_store_scan"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_sighting_of_other_code_does_not_refresh",
+      "_tgt": "qr_buffer_qrbuffer_mark_seen",
+      "source": "test_qr_buffer_test_sighting_of_other_code_does_not_refresh",
+      "target": "qr_buffer_qrbuffer_mark_seen"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_sighting_of_other_code_does_not_refresh",
+      "_tgt": "qr_buffer_qrbuffer_request_payload",
+      "source": "test_qr_buffer_test_sighting_of_other_code_does_not_refresh",
+      "target": "qr_buffer_qrbuffer_request_payload"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L70",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "_tgt": "qr_buffer_qrbuffer",
+      "source": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "target": "qr_buffer_qrbuffer"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L71",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "_tgt": "qr_buffer_qrbuffer_store_scan",
+      "source": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "target": "qr_buffer_qrbuffer_store_scan"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "_tgt": "qr_buffer_qrbuffer_expire",
+      "source": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "target": "qr_buffer_qrbuffer_expire"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L74",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "_tgt": "qr_buffer_qrbuffer_current_value",
+      "source": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "target": "qr_buffer_qrbuffer_current_value"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L77",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "_tgt": "qr_buffer_qrbuffer_request_payload",
+      "source": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "target": "qr_buffer_qrbuffer_request_payload"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L78",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "_tgt": "qr_buffer_qrbuffer_mark_seen",
+      "source": "test_qr_buffer_test_ttl_drops_unseen_qr",
+      "target": "qr_buffer_qrbuffer_mark_seen"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "_tgt": "qr_buffer_qrbuffer",
+      "source": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "target": "qr_buffer_qrbuffer"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "_tgt": "qr_buffer_qrbuffer_store_scan",
+      "source": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "target": "qr_buffer_qrbuffer_store_scan"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L86",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "_tgt": "qr_buffer_qrbuffer_request_payload",
+      "source": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "target": "qr_buffer_qrbuffer_request_payload"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L88",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "_tgt": "qr_buffer_qrbuffer_expire",
+      "source": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "target": "qr_buffer_qrbuffer_expire"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L89",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "_tgt": "qr_buffer_qrbuffer_acknowledge",
+      "source": "test_qr_buffer_test_ttl_does_not_drop_qr_awaiting_ack",
+      "target": "qr_buffer_qrbuffer_acknowledge"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L94",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_guards_off_keep_old_behaviour",
+      "_tgt": "qr_buffer_qrbuffer",
+      "source": "test_qr_buffer_test_guards_off_keep_old_behaviour",
+      "target": "qr_buffer_qrbuffer"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L95",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_guards_off_keep_old_behaviour",
+      "_tgt": "qr_buffer_qrbuffer_store_scan",
+      "source": "test_qr_buffer_test_guards_off_keep_old_behaviour",
+      "target": "qr_buffer_qrbuffer_store_scan"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_guards_off_keep_old_behaviour",
+      "_tgt": "qr_buffer_qrbuffer_expire",
+      "source": "test_qr_buffer_test_guards_off_keep_old_behaviour",
+      "target": "qr_buffer_qrbuffer_expire"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L98",
+      "weight": 1.0,
+      "_src": "test_qr_buffer_test_guards_off_keep_old_behaviour",
+      "_tgt": "qr_buffer_qrbuffer_request_payload",
+      "source": "test_qr_buffer_test_guards_off_keep_old_behaviour",
+      "target": "qr_buffer_qrbuffer_request_payload"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_qr_buffer.py",
+      "source_location": "L1",
+      "weight": 0.8,
+      "_src": "test_qr_buffer_rationale_27",
+      "_tgt": "qr_buffer_qrbuffer",
+      "source": "test_qr_buffer_rationale_27",
+      "target": "qr_buffer_qrbuffer",
+      "confidence_score": 0.5
     },
     {
       "relation": "contains",
@@ -3946,9 +4747,9 @@
       "weight": 0.8,
       "_src": "test_decode_frame_fakedetector",
       "_tgt": "camera_scanner_camerascanner",
+      "confidence_score": 0.5,
       "source": "test_decode_frame_fakedetector",
-      "target": "camera_scanner_camerascanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_camerascanner"
     },
     {
       "relation": "uses",
@@ -3958,9 +4759,9 @@
       "weight": 0.8,
       "_src": "test_decode_frame_fakedetector",
       "_tgt": "camera_scanner_decoderunavailableerror",
+      "confidence_score": 0.5,
       "source": "test_decode_frame_fakedetector",
-      "target": "camera_scanner_decoderunavailableerror",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decoderunavailableerror"
     },
     {
       "relation": "calls",
@@ -3969,8 +4770,8 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L290",
       "weight": 1.0,
-      "_src": "camera_scanner_decode_frame",
-      "_tgt": "test_decode_frame_fakedetector_detectanddecodemulti",
+      "_src": "test_decode_frame_fakedetector_detectanddecodemulti",
+      "_tgt": "camera_scanner_decode_frame",
       "source": "test_decode_frame_fakedetector_detectanddecodemulti",
       "target": "camera_scanner_decode_frame"
     },
@@ -3981,8 +4782,8 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L306",
       "weight": 1.0,
-      "_src": "camera_scanner_decode_frame",
-      "_tgt": "test_decode_frame_fakedetector_detectanddecode",
+      "_src": "test_decode_frame_fakedetector_detectanddecode",
+      "_tgt": "camera_scanner_decode_frame",
       "source": "test_decode_frame_fakedetector_detectanddecode",
       "target": "camera_scanner_decode_frame"
     },
@@ -4138,9 +4939,9 @@
       "weight": 0.8,
       "_src": "test_decode_frame_rationale_1",
       "_tgt": "camera_scanner_camerascanner",
+      "confidence_score": 0.5,
       "source": "test_decode_frame_rationale_1",
-      "target": "camera_scanner_camerascanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_camerascanner"
     },
     {
       "relation": "uses",
@@ -4150,9 +4951,9 @@
       "weight": 0.8,
       "_src": "test_decode_frame_rationale_1",
       "_tgt": "camera_scanner_decoderunavailableerror",
+      "confidence_score": 0.5,
       "source": "test_decode_frame_rationale_1",
-      "target": "camera_scanner_decoderunavailableerror",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decoderunavailableerror"
     },
     {
       "relation": "uses",
@@ -4162,9 +4963,9 @@
       "weight": 0.8,
       "_src": "test_decode_frame_rationale_34",
       "_tgt": "camera_scanner_camerascanner",
+      "confidence_score": 0.5,
       "source": "test_decode_frame_rationale_34",
-      "target": "camera_scanner_camerascanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_camerascanner"
     },
     {
       "relation": "uses",
@@ -4174,9 +4975,9 @@
       "weight": 0.8,
       "_src": "test_decode_frame_rationale_34",
       "_tgt": "camera_scanner_decoderunavailableerror",
+      "confidence_score": 0.5,
       "source": "test_decode_frame_rationale_34",
-      "target": "camera_scanner_decoderunavailableerror",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decoderunavailableerror"
     },
     {
       "relation": "uses",
@@ -4186,9 +4987,9 @@
       "weight": 0.8,
       "_src": "test_decode_frame_rationale_81",
       "_tgt": "camera_scanner_camerascanner",
+      "confidence_score": 0.5,
       "source": "test_decode_frame_rationale_81",
-      "target": "camera_scanner_camerascanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_camerascanner"
     },
     {
       "relation": "uses",
@@ -4198,9 +4999,9 @@
       "weight": 0.8,
       "_src": "test_decode_frame_rationale_81",
       "_tgt": "camera_scanner_decoderunavailableerror",
+      "confidence_score": 0.5,
       "source": "test_decode_frame_rationale_81",
-      "target": "camera_scanner_decoderunavailableerror",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decoderunavailableerror"
     },
     {
       "relation": "uses",
@@ -4210,9 +5011,9 @@
       "weight": 0.8,
       "_src": "test_decode_frame_rationale_96",
       "_tgt": "camera_scanner_camerascanner",
+      "confidence_score": 0.5,
       "source": "test_decode_frame_rationale_96",
-      "target": "camera_scanner_camerascanner",
-      "confidence_score": 0.5
+      "target": "camera_scanner_camerascanner"
     },
     {
       "relation": "uses",
@@ -4222,15 +5023,15 @@
       "weight": 0.8,
       "_src": "test_decode_frame_rationale_96",
       "_tgt": "camera_scanner_decoderunavailableerror",
+      "confidence_score": 0.5,
       "source": "test_decode_frame_rationale_96",
-      "target": "camera_scanner_decoderunavailableerror",
-      "confidence_score": 0.5
+      "target": "camera_scanner_decoderunavailableerror"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L12",
+      "source_location": "L16",
       "weight": 1.0,
       "_src": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_src_rspi_qr_ble_qr_buffer_py",
       "_tgt": "qr_buffer_buffersnapshot",
@@ -4242,7 +5043,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L18",
+      "source_location": "L23",
       "weight": 1.0,
       "_src": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_src_rspi_qr_ble_qr_buffer_py",
       "_tgt": "qr_buffer_qrbuffer",
@@ -4278,7 +5079,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L77",
+      "source_location": "L130",
       "weight": 1.0,
       "_src": "qr_buffer_qrbuffer_snapshot",
       "_tgt": "qr_buffer_buffersnapshot",
@@ -4290,7 +5091,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L19",
+      "source_location": "L39",
       "weight": 1.0,
       "_src": "qr_buffer_qrbuffer",
       "_tgt": "qr_buffer_qrbuffer_init",
@@ -4302,7 +5103,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L27",
+      "source_location": "L57",
       "weight": 1.0,
       "_src": "qr_buffer_qrbuffer",
       "_tgt": "qr_buffer_qrbuffer_store_scan",
@@ -4314,7 +5115,19 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L39",
+      "source_location": "L70",
+      "weight": 1.0,
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "qr_buffer_qrbuffer_mark_seen",
+      "source": "qr_buffer_qrbuffer",
+      "target": "qr_buffer_qrbuffer_mark_seen",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L79",
       "weight": 1.0,
       "_src": "qr_buffer_qrbuffer",
       "_tgt": "qr_buffer_qrbuffer_current_value",
@@ -4326,7 +5139,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L45",
+      "source_location": "L87",
       "weight": 1.0,
       "_src": "qr_buffer_qrbuffer",
       "_tgt": "qr_buffer_qrbuffer_request_payload",
@@ -4338,7 +5151,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L53",
+      "source_location": "L103",
       "weight": 1.0,
       "_src": "qr_buffer_qrbuffer",
       "_tgt": "qr_buffer_qrbuffer_acknowledge",
@@ -4350,7 +5163,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L63",
+      "source_location": "L111",
       "weight": 1.0,
       "_src": "qr_buffer_qrbuffer",
       "_tgt": "qr_buffer_qrbuffer_rearm_if_timed_out",
@@ -4362,7 +5175,19 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
-      "source_location": "L75",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "qr_buffer_qrbuffer_expire",
+      "source": "qr_buffer_qrbuffer",
+      "target": "qr_buffer_qrbuffer_expire",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L128",
       "weight": 1.0,
       "_src": "qr_buffer_qrbuffer",
       "_tgt": "qr_buffer_qrbuffer_snapshot",
@@ -4371,16 +5196,52 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
-      "source_location": "L7",
-      "weight": 0.8,
-      "_src": "ble_gatt_server_invalidargsexception",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L137",
+      "weight": 1.0,
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "qr_buffer_qrbuffer_is_fresh_locked",
+      "source": "qr_buffer_qrbuffer",
+      "target": "qr_buffer_qrbuffer_is_fresh_locked",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L140",
+      "weight": 1.0,
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "qr_buffer_qrbuffer_expire_locked",
+      "source": "qr_buffer_qrbuffer",
+      "target": "qr_buffer_qrbuffer_expire_locked",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L152",
+      "weight": 1.0,
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "qr_buffer_qrbuffer_clear_locked",
+      "source": "qr_buffer_qrbuffer",
+      "target": "qr_buffer_qrbuffer_clear_locked",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_src": "qr_buffer_rationale_24",
       "_tgt": "qr_buffer_qrbuffer",
       "source": "qr_buffer_qrbuffer",
-      "target": "ble_gatt_server_invalidargsexception",
-      "confidence_score": 0.5
+      "target": "qr_buffer_rationale_24",
+      "confidence_score": 1.0
     },
     {
       "relation": "uses",
@@ -4388,11 +5249,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L7",
       "weight": 0.8,
-      "_src": "ble_gatt_server_notsupportedexception",
-      "_tgt": "qr_buffer_qrbuffer",
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "ble_gatt_server_invalidargsexception",
+      "confidence_score": 0.5,
       "source": "qr_buffer_qrbuffer",
-      "target": "ble_gatt_server_notsupportedexception",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_invalidargsexception"
     },
     {
       "relation": "uses",
@@ -4400,11 +5261,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L7",
       "weight": 0.8,
-      "_src": "ble_gatt_server_failedexception",
-      "_tgt": "qr_buffer_qrbuffer",
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "ble_gatt_server_notsupportedexception",
+      "confidence_score": 0.5,
       "source": "qr_buffer_qrbuffer",
-      "target": "ble_gatt_server_failedexception",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_notsupportedexception"
     },
     {
       "relation": "uses",
@@ -4412,11 +5273,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L7",
       "weight": 0.8,
-      "_src": "ble_gatt_server_application",
-      "_tgt": "qr_buffer_qrbuffer",
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "ble_gatt_server_failedexception",
+      "confidence_score": 0.5,
       "source": "qr_buffer_qrbuffer",
-      "target": "ble_gatt_server_application",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_failedexception"
     },
     {
       "relation": "uses",
@@ -4424,11 +5285,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L7",
       "weight": 0.8,
-      "_src": "ble_gatt_server_service",
-      "_tgt": "qr_buffer_qrbuffer",
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "ble_gatt_server_application",
+      "confidence_score": 0.5,
       "source": "qr_buffer_qrbuffer",
-      "target": "ble_gatt_server_service",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_application"
     },
     {
       "relation": "uses",
@@ -4436,11 +5297,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L7",
       "weight": 0.8,
-      "_src": "ble_gatt_server_characteristic",
-      "_tgt": "qr_buffer_qrbuffer",
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "ble_gatt_server_service",
+      "confidence_score": 0.5,
       "source": "qr_buffer_qrbuffer",
-      "target": "ble_gatt_server_characteristic",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_service"
     },
     {
       "relation": "uses",
@@ -4448,11 +5309,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L7",
       "weight": 0.8,
-      "_src": "ble_gatt_server_qrdatacharacteristic",
-      "_tgt": "qr_buffer_qrbuffer",
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "ble_gatt_server_characteristic",
+      "confidence_score": 0.5,
       "source": "qr_buffer_qrbuffer",
-      "target": "ble_gatt_server_qrdatacharacteristic",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_characteristic"
     },
     {
       "relation": "uses",
@@ -4460,11 +5321,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L7",
       "weight": 0.8,
-      "_src": "ble_gatt_server_qrrequestcharacteristic",
-      "_tgt": "qr_buffer_qrbuffer",
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "ble_gatt_server_qrdatacharacteristic",
+      "confidence_score": 0.5,
       "source": "qr_buffer_qrbuffer",
-      "target": "ble_gatt_server_qrrequestcharacteristic",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_qrdatacharacteristic"
     },
     {
       "relation": "uses",
@@ -4472,11 +5333,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L7",
       "weight": 0.8,
-      "_src": "ble_gatt_server_qrservice",
-      "_tgt": "qr_buffer_qrbuffer",
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "ble_gatt_server_qrrequestcharacteristic",
+      "confidence_score": 0.5,
       "source": "qr_buffer_qrbuffer",
-      "target": "ble_gatt_server_qrservice",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_qrrequestcharacteristic"
     },
     {
       "relation": "uses",
@@ -4484,11 +5345,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L7",
       "weight": 0.8,
-      "_src": "ble_gatt_server_advertisement",
-      "_tgt": "qr_buffer_qrbuffer",
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "ble_gatt_server_qrservice",
+      "confidence_score": 0.5,
       "source": "qr_buffer_qrbuffer",
-      "target": "ble_gatt_server_advertisement",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_qrservice"
     },
     {
       "relation": "uses",
@@ -4496,11 +5357,23 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L7",
       "weight": 0.8,
-      "_src": "ble_gatt_server_bleserver",
-      "_tgt": "qr_buffer_qrbuffer",
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "ble_gatt_server_advertisement",
+      "confidence_score": 0.5,
       "source": "qr_buffer_qrbuffer",
-      "target": "ble_gatt_server_bleserver",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_advertisement"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
+      "source_location": "L7",
+      "weight": 0.8,
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "ble_gatt_server_bleserver",
+      "confidence_score": 0.5,
+      "source": "qr_buffer_qrbuffer",
+      "target": "ble_gatt_server_bleserver"
     },
     {
       "relation": "calls",
@@ -4509,10 +5382,46 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/app.py",
       "source_location": "L35",
       "weight": 1.0,
-      "_src": "app_main",
-      "_tgt": "qr_buffer_qrbuffer",
+      "_src": "qr_buffer_qrbuffer",
+      "_tgt": "app_main",
       "source": "qr_buffer_qrbuffer",
       "target": "app_main"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L71",
+      "weight": 1.0,
+      "_src": "qr_buffer_rationale_71",
+      "_tgt": "qr_buffer_qrbuffer_mark_seen",
+      "source": "qr_buffer_qrbuffer_mark_seen",
+      "target": "qr_buffer_rationale_71",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "_src": "qr_buffer_qrbuffer_current_value",
+      "_tgt": "qr_buffer_qrbuffer_expire_locked",
+      "source": "qr_buffer_qrbuffer_current_value",
+      "target": "qr_buffer_qrbuffer_expire_locked",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "_src": "qr_buffer_qrbuffer_current_value",
+      "_tgt": "qr_buffer_qrbuffer_is_fresh_locked",
+      "source": "qr_buffer_qrbuffer_current_value",
+      "target": "qr_buffer_qrbuffer_is_fresh_locked",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -4521,10 +5430,34 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L131",
       "weight": 1.0,
-      "_src": "ble_gatt_server_qrdatacharacteristic_read_value",
-      "_tgt": "qr_buffer_qrbuffer_current_value",
+      "_src": "qr_buffer_qrbuffer_current_value",
+      "_tgt": "ble_gatt_server_qrdatacharacteristic_read_value",
       "source": "qr_buffer_qrbuffer_current_value",
       "target": "ble_gatt_server_qrdatacharacteristic_read_value"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L90",
+      "weight": 1.0,
+      "_src": "qr_buffer_qrbuffer_request_payload",
+      "_tgt": "qr_buffer_qrbuffer_expire_locked",
+      "source": "qr_buffer_qrbuffer_request_payload",
+      "target": "qr_buffer_qrbuffer_expire_locked",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L93",
+      "weight": 1.0,
+      "_src": "qr_buffer_qrbuffer_request_payload",
+      "_tgt": "qr_buffer_qrbuffer_is_fresh_locked",
+      "source": "qr_buffer_qrbuffer_request_payload",
+      "target": "qr_buffer_qrbuffer_is_fresh_locked",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -4533,10 +5466,22 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L179",
       "weight": 1.0,
-      "_src": "ble_gatt_server_qrrequestcharacteristic_write_value",
-      "_tgt": "qr_buffer_qrbuffer_request_payload",
+      "_src": "qr_buffer_qrbuffer_request_payload",
+      "_tgt": "ble_gatt_server_qrrequestcharacteristic_write_value",
       "source": "qr_buffer_qrbuffer_request_payload",
       "target": "ble_gatt_server_qrrequestcharacteristic_write_value"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L108",
+      "weight": 1.0,
+      "_src": "qr_buffer_qrbuffer_acknowledge",
+      "_tgt": "qr_buffer_qrbuffer_clear_locked",
+      "source": "qr_buffer_qrbuffer_acknowledge",
+      "target": "qr_buffer_qrbuffer_clear_locked",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -4545,10 +5490,46 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L175",
       "weight": 1.0,
-      "_src": "ble_gatt_server_qrrequestcharacteristic_write_value",
-      "_tgt": "qr_buffer_qrbuffer_acknowledge",
+      "_src": "qr_buffer_qrbuffer_acknowledge",
+      "_tgt": "ble_gatt_server_qrrequestcharacteristic_write_value",
       "source": "qr_buffer_qrbuffer_acknowledge",
       "target": "ble_gatt_server_qrrequestcharacteristic_write_value"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L126",
+      "weight": 1.0,
+      "_src": "qr_buffer_qrbuffer_expire",
+      "_tgt": "qr_buffer_qrbuffer_expire_locked",
+      "source": "qr_buffer_qrbuffer_expire",
+      "target": "qr_buffer_qrbuffer_expire_locked",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L124",
+      "weight": 1.0,
+      "_src": "qr_buffer_rationale_124",
+      "_tgt": "qr_buffer_qrbuffer_expire",
+      "source": "qr_buffer_qrbuffer_expire",
+      "target": "qr_buffer_rationale_124",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/qr_buffer.py",
+      "source_location": "L149",
+      "weight": 1.0,
+      "_src": "qr_buffer_qrbuffer_expire_locked",
+      "_tgt": "qr_buffer_qrbuffer_clear_locked",
+      "source": "qr_buffer_qrbuffer_expire_locked",
+      "target": "qr_buffer_qrbuffer_clear_locked",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -4628,10 +5609,190 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L11",
       "weight": 0.8,
-      "_src": "camera_scanner_cameraunavailableerror",
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_cameraunavailableerror",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_cameraunavailableerror"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_decoderunavailableerror",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_decoderunavailableerror"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_zbardecoder",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_zbardecoder"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_opencvdecoder",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_opencvdecoder"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_polarityplanner"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_decodepipeline"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_camerascanner",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_camerascanner"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_picamera2capture",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_picamera2capture"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_opencvcapture",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_opencvcapture"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_rationale_27",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_rationale_27"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_rationale_56",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_rationale_56"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_rationale_97",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_rationale_97"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_rationale_114",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_rationale_114"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_rationale_130",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_rationale_130"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_rationale_163",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_rationale_163"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "camera_scanner_rationale_219",
       "_tgt": "config_settings",
       "source": "config_settings",
-      "target": "camera_scanner_cameraunavailableerror",
+      "target": "camera_scanner_rationale_219",
       "confidence_score": 0.5
     },
     {
@@ -4640,190 +5801,10 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L11",
       "weight": 0.8,
-      "_src": "camera_scanner_decoderunavailableerror",
+      "_src": "camera_scanner_rationale_284",
       "_tgt": "config_settings",
       "source": "config_settings",
-      "target": "camera_scanner_decoderunavailableerror",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_zbardecoder",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_zbardecoder",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_opencvdecoder",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_opencvdecoder",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_polarityplanner",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_decodepipeline",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_camerascanner",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_camerascanner",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_picamera2capture",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_picamera2capture",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_opencvcapture",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_opencvcapture",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_27",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_rationale_27",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_56",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_rationale_56",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_97",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_rationale_97",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_114",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_rationale_114",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_130",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_rationale_130",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_163",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_rationale_163",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_211",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_rationale_211",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L11",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_274",
-      "_tgt": "config_settings",
-      "source": "config_settings",
-      "target": "camera_scanner_rationale_274",
+      "target": "camera_scanner_rationale_284",
       "confidence_score": 0.5
     },
     {
@@ -4832,11 +5813,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L6",
       "weight": 0.8,
-      "_src": "ble_gatt_server_invalidargsexception",
-      "_tgt": "config_settings",
+      "_src": "config_settings",
+      "_tgt": "ble_gatt_server_invalidargsexception",
+      "confidence_score": 0.5,
       "source": "config_settings",
-      "target": "ble_gatt_server_invalidargsexception",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_invalidargsexception"
     },
     {
       "relation": "uses",
@@ -4844,11 +5825,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L6",
       "weight": 0.8,
-      "_src": "ble_gatt_server_notsupportedexception",
-      "_tgt": "config_settings",
+      "_src": "config_settings",
+      "_tgt": "ble_gatt_server_notsupportedexception",
+      "confidence_score": 0.5,
       "source": "config_settings",
-      "target": "ble_gatt_server_notsupportedexception",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_notsupportedexception"
     },
     {
       "relation": "uses",
@@ -4856,11 +5837,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L6",
       "weight": 0.8,
-      "_src": "ble_gatt_server_failedexception",
-      "_tgt": "config_settings",
+      "_src": "config_settings",
+      "_tgt": "ble_gatt_server_failedexception",
+      "confidence_score": 0.5,
       "source": "config_settings",
-      "target": "ble_gatt_server_failedexception",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_failedexception"
     },
     {
       "relation": "uses",
@@ -4868,11 +5849,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L6",
       "weight": 0.8,
-      "_src": "ble_gatt_server_application",
-      "_tgt": "config_settings",
+      "_src": "config_settings",
+      "_tgt": "ble_gatt_server_application",
+      "confidence_score": 0.5,
       "source": "config_settings",
-      "target": "ble_gatt_server_application",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_application"
     },
     {
       "relation": "uses",
@@ -4880,11 +5861,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L6",
       "weight": 0.8,
-      "_src": "ble_gatt_server_service",
-      "_tgt": "config_settings",
+      "_src": "config_settings",
+      "_tgt": "ble_gatt_server_service",
+      "confidence_score": 0.5,
       "source": "config_settings",
-      "target": "ble_gatt_server_service",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_service"
     },
     {
       "relation": "uses",
@@ -4892,11 +5873,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L6",
       "weight": 0.8,
-      "_src": "ble_gatt_server_characteristic",
-      "_tgt": "config_settings",
+      "_src": "config_settings",
+      "_tgt": "ble_gatt_server_characteristic",
+      "confidence_score": 0.5,
       "source": "config_settings",
-      "target": "ble_gatt_server_characteristic",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_characteristic"
     },
     {
       "relation": "uses",
@@ -4904,11 +5885,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L6",
       "weight": 0.8,
-      "_src": "ble_gatt_server_qrdatacharacteristic",
-      "_tgt": "config_settings",
+      "_src": "config_settings",
+      "_tgt": "ble_gatt_server_qrdatacharacteristic",
+      "confidence_score": 0.5,
       "source": "config_settings",
-      "target": "ble_gatt_server_qrdatacharacteristic",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_qrdatacharacteristic"
     },
     {
       "relation": "uses",
@@ -4916,11 +5897,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L6",
       "weight": 0.8,
-      "_src": "ble_gatt_server_qrrequestcharacteristic",
-      "_tgt": "config_settings",
+      "_src": "config_settings",
+      "_tgt": "ble_gatt_server_qrrequestcharacteristic",
+      "confidence_score": 0.5,
       "source": "config_settings",
-      "target": "ble_gatt_server_qrrequestcharacteristic",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_qrrequestcharacteristic"
     },
     {
       "relation": "uses",
@@ -4928,11 +5909,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L6",
       "weight": 0.8,
-      "_src": "ble_gatt_server_qrservice",
-      "_tgt": "config_settings",
+      "_src": "config_settings",
+      "_tgt": "ble_gatt_server_qrservice",
+      "confidence_score": 0.5,
       "source": "config_settings",
-      "target": "ble_gatt_server_qrservice",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_qrservice"
     },
     {
       "relation": "uses",
@@ -4940,11 +5921,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L6",
       "weight": 0.8,
-      "_src": "ble_gatt_server_advertisement",
-      "_tgt": "config_settings",
+      "_src": "config_settings",
+      "_tgt": "ble_gatt_server_advertisement",
+      "confidence_score": 0.5,
       "source": "config_settings",
-      "target": "ble_gatt_server_advertisement",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_advertisement"
     },
     {
       "relation": "uses",
@@ -4952,11 +5933,11 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L6",
       "weight": 0.8,
-      "_src": "ble_gatt_server_bleserver",
-      "_tgt": "config_settings",
+      "_src": "config_settings",
+      "_tgt": "ble_gatt_server_bleserver",
+      "confidence_score": 0.5,
       "source": "config_settings",
-      "target": "ble_gatt_server_bleserver",
-      "confidence_score": 0.5
+      "target": "ble_gatt_server_bleserver"
     },
     {
       "relation": "calls",
@@ -4965,10 +5946,34 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/app.py",
       "source_location": "L13",
       "weight": 1.0,
-      "_src": "app_main",
-      "_tgt": "config_settings",
+      "_src": "config_settings",
+      "_tgt": "app_main",
       "source": "config_settings",
       "target": "app_main"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_rationale_211",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_rationale_211"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L11",
+      "weight": 0.8,
+      "_src": "config_settings",
+      "_tgt": "camera_scanner_rationale_274",
+      "confidence_score": 0.5,
+      "source": "config_settings",
+      "target": "camera_scanner_rationale_274"
     },
     {
       "relation": "contains",
@@ -5036,10 +6041,190 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L12",
       "weight": 0.8,
-      "_src": "camera_scanner_cameraunavailableerror",
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_cameraunavailableerror",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_cameraunavailableerror"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_decoderunavailableerror",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_decoderunavailableerror"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_zbardecoder",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_zbardecoder"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_opencvdecoder",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_opencvdecoder"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_polarityplanner",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_polarityplanner"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_decodepipeline",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_decodepipeline"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_camerascanner",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_camerascanner"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_picamera2capture",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_picamera2capture"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_opencvcapture",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_opencvcapture"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_rationale_27",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_rationale_27"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_rationale_56",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_rationale_56"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_rationale_97",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_rationale_97"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_rationale_114",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_rationale_114"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_rationale_130",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_rationale_130"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_rationale_163",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_rationale_163"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "camera_scanner_rationale_219",
       "_tgt": "scan_gate_scangate",
       "source": "scan_gate_scangate",
-      "target": "camera_scanner_cameraunavailableerror",
+      "target": "camera_scanner_rationale_219",
       "confidence_score": 0.5
     },
     {
@@ -5048,190 +6233,10 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L12",
       "weight": 0.8,
-      "_src": "camera_scanner_decoderunavailableerror",
+      "_src": "camera_scanner_rationale_284",
       "_tgt": "scan_gate_scangate",
       "source": "scan_gate_scangate",
-      "target": "camera_scanner_decoderunavailableerror",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_zbardecoder",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_zbardecoder",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_opencvdecoder",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_opencvdecoder",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_polarityplanner",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_polarityplanner",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_decodepipeline",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_decodepipeline",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_camerascanner",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_camerascanner",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_picamera2capture",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_picamera2capture",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_opencvcapture",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_opencvcapture",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_27",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_rationale_27",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_56",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_rationale_56",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_97",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_rationale_97",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_114",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_rationale_114",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_130",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_rationale_130",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_163",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_rationale_163",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_211",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_rationale_211",
-      "confidence_score": 0.5
-    },
-    {
-      "relation": "uses",
-      "confidence": "INFERRED",
-      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L12",
-      "weight": 0.8,
-      "_src": "camera_scanner_rationale_274",
-      "_tgt": "scan_gate_scangate",
-      "source": "scan_gate_scangate",
-      "target": "camera_scanner_rationale_274",
+      "target": "camera_scanner_rationale_284",
       "confidence_score": 0.5
     },
     {
@@ -5241,10 +6246,34 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L190",
       "weight": 1.0,
-      "_src": "camera_scanner_camerascanner_init",
-      "_tgt": "scan_gate_scangate",
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_camerascanner_init",
       "source": "scan_gate_scangate",
       "target": "camera_scanner_camerascanner_init"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_rationale_211",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_rationale_211"
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
+      "source_location": "L12",
+      "weight": 0.8,
+      "_src": "scan_gate_scangate",
+      "_tgt": "camera_scanner_rationale_274",
+      "confidence_score": 0.5,
+      "source": "scan_gate_scangate",
+      "target": "camera_scanner_rationale_274"
     },
     {
       "relation": "calls",
@@ -5253,8 +6282,8 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
       "source_location": "L256",
       "weight": 1.0,
-      "_src": "camera_scanner_camerascanner_run_camera_loop",
-      "_tgt": "scan_gate_scangate_observe",
+      "_src": "scan_gate_scangate_observe",
+      "_tgt": "camera_scanner_camerascanner_run_camera_loop",
       "source": "scan_gate_scangate_observe",
       "target": "camera_scanner_camerascanner_run_camera_loop"
     },
@@ -5370,7 +6399,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L273",
+      "source_location": "L283",
       "weight": 1.0,
       "_src": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_src_rspi_qr_ble_camera_scanner_py",
       "_tgt": "camera_scanner_decode_frame",
@@ -5382,7 +6411,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L314",
+      "source_location": "L324",
       "weight": 1.0,
       "_src": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_src_rspi_qr_ble_camera_scanner_py",
       "_tgt": "camera_scanner_picamera2capture",
@@ -5394,7 +6423,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L350",
+      "source_location": "L360",
       "weight": 1.0,
       "_src": "users_elw_documents_programacion_fish_proyect_projects_tote_rspi_qr_ble_src_rspi_qr_ble_camera_scanner_py",
       "_tgt": "camera_scanner_opencvcapture",
@@ -5430,7 +6459,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L319",
+      "source_location": "L329",
       "weight": 1.0,
       "_src": "camera_scanner_picamera2capture_init",
       "_tgt": "camera_scanner_cameraunavailableerror",
@@ -5442,7 +6471,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L358",
+      "source_location": "L368",
       "weight": 1.0,
       "_src": "camera_scanner_opencvcapture_init",
       "_tgt": "camera_scanner_cameraunavailableerror",
@@ -5454,7 +6483,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L363",
+      "source_location": "L373",
       "weight": 1.0,
       "_src": "camera_scanner_opencvcapture_read",
       "_tgt": "camera_scanner_cameraunavailableerror",
@@ -5481,8 +6510,8 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
       "source_location": "L267",
       "weight": 1.0,
-      "_src": "ble_gatt_server_bleserver_run",
-      "_tgt": "runtimeerror",
+      "_src": "runtimeerror",
+      "_tgt": "ble_gatt_server_bleserver_run",
       "source": "runtimeerror",
       "target": "ble_gatt_server_bleserver_run"
     },
@@ -5526,7 +6555,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L241",
+      "source_location": "L249",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner_run_camera_loop",
       "_tgt": "camera_scanner_make_decoder",
@@ -5670,7 +6699,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L243",
+      "source_location": "L251",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner_run_camera_loop",
       "_tgt": "camera_scanner_polarityplanner",
@@ -5778,7 +6807,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L240",
+      "source_location": "L248",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner_run_camera_loop",
       "_tgt": "camera_scanner_decodepipeline",
@@ -5802,7 +6831,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L255",
+      "source_location": "L263",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner_run_camera_loop",
       "_tgt": "camera_scanner_decodepipeline_feed",
@@ -5838,7 +6867,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L192",
+      "source_location": "L200",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner",
       "_tgt": "camera_scanner_camerascanner_start",
@@ -5850,7 +6879,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L198",
+      "source_location": "L206",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner",
       "_tgt": "camera_scanner_camerascanner_stop",
@@ -5862,7 +6891,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L210",
+      "source_location": "L218",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner",
       "_tgt": "camera_scanner_camerascanner_run",
@@ -5874,7 +6903,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L238",
+      "source_location": "L246",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner",
       "_tgt": "camera_scanner_camerascanner_run_camera_loop",
@@ -5886,7 +6915,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L267",
+      "source_location": "L277",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner",
       "_tgt": "camera_scanner_camerascanner_open_capture",
@@ -5901,8 +6930,8 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/app.py",
       "source_location": "L36",
       "weight": 1.0,
-      "_src": "app_main",
-      "_tgt": "camera_scanner_camerascanner",
+      "_src": "camera_scanner_camerascanner",
+      "_tgt": "app_main",
       "source": "camera_scanner_camerascanner",
       "target": "app_main"
     },
@@ -5910,7 +6939,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L331",
+      "source_location": "L341",
       "weight": 1.0,
       "_src": "camera_scanner_picamera2capture_init",
       "_tgt": "camera_scanner_camerascanner_start",
@@ -5925,8 +6954,8 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/app.py",
       "source_location": "L39",
       "weight": 1.0,
-      "_src": "app_main",
-      "_tgt": "camera_scanner_camerascanner_start",
+      "_src": "camera_scanner_camerascanner_start",
+      "_tgt": "app_main",
       "source": "camera_scanner_camerascanner_start",
       "target": "app_main"
     },
@@ -5934,7 +6963,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L345",
+      "source_location": "L355",
       "weight": 1.0,
       "_src": "camera_scanner_picamera2capture_close",
       "_tgt": "camera_scanner_camerascanner_stop",
@@ -5949,8 +6978,8 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/app.py",
       "source_location": "L47",
       "weight": 1.0,
-      "_src": "app_main",
-      "_tgt": "camera_scanner_camerascanner_stop",
+      "_src": "camera_scanner_camerascanner_stop",
+      "_tgt": "app_main",
       "source": "camera_scanner_camerascanner_stop",
       "target": "app_main"
     },
@@ -5958,7 +6987,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L221",
+      "source_location": "L229",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner_run",
       "_tgt": "camera_scanner_camerascanner_run_camera_loop",
@@ -5970,19 +6999,19 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L211",
+      "source_location": "L219",
       "weight": 1.0,
-      "_src": "camera_scanner_rationale_211",
+      "_src": "camera_scanner_rationale_219",
       "_tgt": "camera_scanner_camerascanner_run",
       "source": "camera_scanner_camerascanner_run",
-      "target": "camera_scanner_rationale_211",
+      "target": "camera_scanner_rationale_219",
       "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L245",
+      "source_location": "L253",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner_run_camera_loop",
       "_tgt": "camera_scanner_camerascanner_open_capture",
@@ -5994,7 +7023,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L255",
+      "source_location": "L263",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner_run_camera_loop",
       "_tgt": "camera_scanner_opencvcapture_read",
@@ -6006,7 +7035,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L263",
+      "source_location": "L273",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner_run_camera_loop",
       "_tgt": "camera_scanner_opencvcapture_close",
@@ -6018,7 +7047,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L269",
+      "source_location": "L279",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner_open_capture",
       "_tgt": "camera_scanner_picamera2capture",
@@ -6030,7 +7059,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L270",
+      "source_location": "L280",
       "weight": 1.0,
       "_src": "camera_scanner_camerascanner_open_capture",
       "_tgt": "camera_scanner_opencvcapture",
@@ -6042,7 +7071,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L315",
+      "source_location": "L325",
       "weight": 1.0,
       "_src": "camera_scanner_picamera2capture",
       "_tgt": "camera_scanner_picamera2capture_init",
@@ -6054,7 +7083,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L334",
+      "source_location": "L344",
       "weight": 1.0,
       "_src": "camera_scanner_picamera2capture",
       "_tgt": "camera_scanner_picamera2capture_read",
@@ -6066,7 +7095,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L338",
+      "source_location": "L348",
       "weight": 1.0,
       "_src": "camera_scanner_picamera2capture",
       "_tgt": "camera_scanner_picamera2capture_close",
@@ -6078,7 +7107,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L347",
+      "source_location": "L357",
       "weight": 1.0,
       "_src": "camera_scanner_picamera2capture_close",
       "_tgt": "camera_scanner_opencvcapture_close",
@@ -6090,7 +7119,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L351",
+      "source_location": "L361",
       "weight": 1.0,
       "_src": "camera_scanner_opencvcapture",
       "_tgt": "camera_scanner_opencvcapture_init",
@@ -6102,7 +7131,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L360",
+      "source_location": "L370",
       "weight": 1.0,
       "_src": "camera_scanner_opencvcapture",
       "_tgt": "camera_scanner_opencvcapture_read",
@@ -6114,7 +7143,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py",
-      "source_location": "L366",
+      "source_location": "L376",
       "weight": 1.0,
       "_src": "camera_scanner_opencvcapture",
       "_tgt": "camera_scanner_opencvcapture_close",
@@ -6369,8 +7398,8 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/app.py",
       "source_location": "L44",
       "weight": 1.0,
-      "_src": "app_main",
-      "_tgt": "exception",
+      "_src": "exception",
+      "_tgt": "app_main",
       "source": "exception",
       "target": "app_main"
     },
@@ -6906,7 +7935,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/ble_gatt_server.py",
-      "source_location": "L418",
+      "source_location": "L419",
       "weight": 1.0,
       "_src": "ble_gatt_server_bleserver_run",
       "_tgt": "ble_gatt_server_advertisement_get_path",
@@ -6957,8 +7986,8 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/app.py",
       "source_location": "L40",
       "weight": 1.0,
-      "_src": "app_main",
-      "_tgt": "ble_gatt_server_bleserver",
+      "_src": "ble_gatt_server_bleserver",
+      "_tgt": "app_main",
       "source": "ble_gatt_server_bleserver",
       "target": "app_main"
     },
@@ -6969,8 +7998,8 @@
       "source_file": "/Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/app.py",
       "source_location": "L40",
       "weight": 1.0,
-      "_src": "app_main",
-      "_tgt": "ble_gatt_server_bleserver_run",
+      "_src": "ble_gatt_server_bleserver_run",
+      "_tgt": "app_main",
       "source": "ble_gatt_server_bleserver_run",
       "target": "app_main"
     },

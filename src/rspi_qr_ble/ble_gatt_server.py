@@ -397,6 +397,7 @@ class BLEServer:
         def _tick_ack_timeout():
             if self._buffer.rearm_if_timed_out():
                 LOG.info("[BLE] ACK timeout - QR rearmado para proximo request")
+            self._buffer.expire()
             return True
 
         GLib.timeout_add(500, _tick_ack_timeout)

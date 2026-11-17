@@ -29,6 +29,7 @@ ESP32 (central)               Pi (peripheral)
 ```
 
 - Si el ESP32 no envía `ACK` dentro de `ACK_TIMEOUT_MS` (por defecto 15 s), el QR queda **rearmado** para el siguiente `GET`.
+- **QR vencido:** si un tote se va sin que su QR se use (por ejemplo, llenado en modo manual), el siguiente tote no hereda su ID. Un `GET` solo entrega el QR si la cámara lo vio en los últimos `QR_FRESH_MS`; si no, responde `NO_QR` y el ESP32 vuelve a pedir a los 3 s. Además, un QR que nadie ha visto en `QR_TTL_MS` se borra del buffer. Ambos tiempos cuentan desde la última vez que la cámara vio el código, así que un tote quieto frente a la cámara no se vence.
 - El ESP32 (`tote_inbound`) realiza un `GET` cada 3 segundos mientras está en estado `WAITING_TOTE_ID`.
 
 ---
@@ -89,6 +90,8 @@ Todas tienen valor por defecto; en producción se configuran en el unit de syste
 | `BLE_QR_DATA_CHAR_UUID` | `12345678-...abd` | UUID de la characteristic de datos |
 | `BLE_QR_REQ_CHAR_UUID` | `12345678-...abe` | UUID de la characteristic de request |
 | `ACK_TIMEOUT_MS` | `15000` | Ms sin ACK antes de rearmar el QR |
+| `QR_FRESH_MS` | `5000` | Un `GET` solo recibe el QR si la cámara lo vio en estos ms; si no, `NO_QR`. `0` = desactivado |
+| `QR_TTL_MS` | `180000` | Borra del buffer un QR que nadie ha visto en estos ms. `0` = desactivado |
 | `SCAN_INTERVAL_MS` | `0` | Pausa extra entre frames (ms). La captura ya espera el siguiente frame de la cámara |
 | `DECODE_WORKERS` | `2` | Hilos decodificando en paralelo; ver *Rendimiento* |
 | `QR_DECODER` | `auto` | `auto` (zbar si está, si no OpenCV), `zbar` u `opencv`. Nombrar uno explícitamente falla al arrancar si no está instalado |

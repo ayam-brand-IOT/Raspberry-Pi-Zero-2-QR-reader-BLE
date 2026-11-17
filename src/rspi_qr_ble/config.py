@@ -25,6 +25,12 @@ class Settings:
     qr_data_char_uuid: str = os.getenv("BLE_QR_DATA_CHAR_UUID", "12345678-1234-1234-1234-123456789abd")
     qr_req_char_uuid: str = os.getenv("BLE_QR_REQ_CHAR_UUID", "12345678-1234-1234-1234-123456789abe")
     ack_timeout_ms: int = _env_int("ACK_TIMEOUT_MS", 15000)
+    #  A GET only gets the QR if the camera saw it this recently; otherwise
+    #  NO_QR, so a tote that left without its QR being used (manual fill)
+    #  can't hand its ID to the next tote. 0 = off.
+    qr_fresh_ms: int = _env_int("QR_FRESH_MS", 5000)
+    #  Drop a buffered QR nobody has seen for this long. 0 = off.
+    qr_ttl_ms: int = _env_int("QR_TTL_MS", 180000)
     #  Extra pause between frames. Zero: the capture blocks until the camera's
     #  next frame, so the loop paces itself at the sensor's rate.
     scan_interval_ms: int = _env_int("SCAN_INTERVAL_MS", 0)
