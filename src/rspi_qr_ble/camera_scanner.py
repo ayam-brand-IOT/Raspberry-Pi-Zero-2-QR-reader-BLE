@@ -63,11 +63,14 @@ class _ZbarDecoder:
         LOG.info("QR decoder: zbar")
 
     def __call__(self, frame) -> Optional[str]:
-        import cv2
-
         # The picamera2 capture already hands over the Y plane; only the
-        # OpenCV (USB) capture still delivers BGR.
-        gray = frame if frame.ndim == 2 else cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+        # OpenCV (USB) capture still delivers BGR, so only it needs cv2.
+        if frame.ndim == 2:
+            gray = frame
+        else:
+            import cv2
+
+            gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
         for result in self._pyzbar.decode(gray, symbols=self._symbols):
             text = result.data.decode("utf-8", errors="replace").strip()
             if text:
@@ -88,9 +91,11 @@ class _OpenCVDecoder:
 
 
 def _invert(frame):
-    import cv2
+    # numpy instead of cv2.bitwise_not: same result on uint8 frames, and it
+    # keeps OpenCV out of the picamera2 + zbar path entirely.
+    import numpy
 
-    return cv2.bitwise_not(frame)
+    return numpy.invert(frame)
 
 
 class PolarityPlanner:

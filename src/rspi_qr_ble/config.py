@@ -1,7 +1,30 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from pathlib import Path
 import os
+
+
+def _load_env_file() -> None:
+    """
+    Per-host overrides without touching the systemd unit (which needs root):
+    KEY=VALUE lines in Rspi_QR_BLE/.env, or the file named by RSPI_QR_BLE_ENV.
+    Variables already set in the environment win.
+    """
+    path = Path(os.getenv("RSPI_QR_BLE_ENV", Path(__file__).resolve().parents[2] / ".env"))
+    try:
+        lines = path.read_text().splitlines()
+    except OSError:
+        return
+    for line in lines:
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
+
+
+_load_env_file()
 
 
 def _env_int(name: str, default: int) -> int:
@@ -53,5 +76,15 @@ class Settings:
     #  Also read white-on-black labels: the polarity alternates per frame and
     #  sticks on a hit, so it costs no extra decode.
     qr_try_inverted: bool = _env_bool("QR_TRY_INVERTED", True)
+    #  Advertising interval (ms). Faster than BlueZ's default so a station that
+    #  lost the link finds the reader again quickly. 0 = BlueZ default.
+    adv_min_interval_ms: int = _env_int("ADV_MIN_INTERVAL_MS", 100)
+    adv_max_interval_ms: int = _env_int("ADV_MAX_INTERVAL_MS", 150)
+    #  Restart the process if the BLE main loop stops ticking this long.
+    ble_watchdog_s: int = _env_int("BLE_WATCHDOG_S", 30)
+    #  Drop a connected central that has written nothing (not even the
+    #  station's PING every 5 s) for this long: a half-dead link keeps the
+    #  reader from advertising and the station could not reconnect. 0 = off.
+    ble_silent_link_s: int = _env_int("BLE_SILENT_LINK_S", 20)
     log_level: str = os.getenv("LOG_LEVEL", "INFO").upper()
 

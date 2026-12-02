@@ -79,6 +79,36 @@ BLEServer (GLib MainLoop)               │
 
 ---
 
+## Diagnóstico de reinicios
+
+El instalador de diagnóstico guarda el journal en la microSD y registra cada
+minuto el identificador del arranque, uptime, memoria, temperatura, indicadores
+de alimentación/frecuencia, contadores WiFi y estado de sincronización del reloj.
+Se instala de forma independiente con Python del sistema.
+
+```bash
+sudo bash tools/install_boot_diagnostics.sh
+sudo /usr/local/sbin/tote-boot-diagnostics report
+```
+
+El journal tiene un límite de 100 MiB, reserva 256 MiB de espacio libre y conserva
+como máximo 14 días, sujeto al espacio disponible. Sincroniza cada 30 segundos.
+El instalador verifica que la primera muestra se haya guardado en disco.
+Para revisar el último arranque después de un reinicio, usar el comando `report`.
+Para consultar las muestras actuales o el temporizador, ejecutar
+
+```bash
+journalctl -t tote-boot-health -b -n 10 -o cat
+systemctl status tote-boot-health.timer
+```
+
+Un apagado brusco puede perder las últimas muestras. El final del journal y las
+muestras previas ayudan a investigar cortes, bloqueos, problemas de alimentación
+y solicitudes de reinicio. La causa exacta depende de la evidencia conservada.
+El diagnóstico también enumera archivos de fallo persistente en `pstore` cuando
+el kernel y el hardware los proporcionan. Los registros anteriores a la
+instalación que estaban únicamente en RAM se perdieron al reiniciar.
+
 ## Variables de entorno
 
 Todas tienen valor por defecto; en producción se configuran en el unit de systemd.

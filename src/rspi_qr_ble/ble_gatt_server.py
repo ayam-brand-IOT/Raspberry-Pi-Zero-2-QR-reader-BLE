@@ -1,6 +1,9 @@
 from __future__ import annotations
 
 import logging
+import os
+import socket
+import time
 from typing import Iterable, List
 
 from .config import Settings
@@ -18,6 +21,12 @@ GATT_MANAGER_IFACE = "org.bluez.GattManager1"
 GATT_SERVICE_IFACE = "org.bluez.GattService1"
 GATT_CHRC_IFACE = "org.bluez.GattCharacteristic1"
 ADAPTER_IFACE = "org.bluez.Adapter1"
+DEVICE_IFACE = "org.bluez.Device1"
+
+#  Liveness probe: the station writes PING every few seconds and expects PONG
+#  by notification. It never touches the QR buffer.
+PING = "PING"
+PONG = "PONG"
 
 
 def _to_dbus_bytes(text: str):
@@ -166,9 +175,17 @@ class QRRequestCharacteristic(Characteristic):
         super().__init__(bus, index, uuid, ["write", "write-without-response"], service)
         self._buffer = qr_buffer
         self._data_characteristic = data_characteristic
+        self.last_write = 0.0
 
     def write_value(self, value: bytes) -> None:
+        self.last_write = time.monotonic()
         text = value.decode("utf-8", errors="replace")
+
+        if text == PING:
+            LOG.debug("[BLE] PING -> PONG")
+            self._data_characteristic.notify_value(PONG)
+            return
+
         LOG.info('[BLE] Write recibido: "%s"', text)
 
         if text == "ACK":
@@ -215,17 +232,24 @@ class Advertisement:
         self.ad_type = "peripheral"
         self.local_name = settings.ble_device_name
         self.service_uuids = [settings.service_uuid]
+        #  Faster advertising than the kernel default (~1.28 s) so a station that
+        #  lost the link finds the reader again in a fraction of a second.
+        #  MinInterval/MaxInterval are experimental in BlueZ (bluetoothd -E).
+        self.min_interval_ms = settings.adv_min_interval_ms
+        self.max_interval_ms = settings.adv_max_interval_ms
 
     def get_properties(self):
         import dbus
 
-        return {
-            LE_ADVERTISEMENT_IFACE: {
-                "Type": self.ad_type,
-                "ServiceUUIDs": dbus.Array(self.service_uuids, signature="s"),
-                "LocalName": dbus.String(self.local_name),
-            }
+        props = {
+            "Type": self.ad_type,
+            "ServiceUUIDs": dbus.Array(self.service_uuids, signature="s"),
+            "LocalName": dbus.String(self.local_name),
         }
+        if self.min_interval_ms > 0 and self.max_interval_ms >= self.min_interval_ms:
+            props["MinInterval"] = dbus.UInt32(self.min_interval_ms)
+            props["MaxInterval"] = dbus.UInt32(self.max_interval_ms)
+        return {LE_ADVERTISEMENT_IFACE: props}
 
     def get_path(self):
         import dbus
@@ -248,10 +272,89 @@ def _find_adapter(bus):
     return fallback
 
 
+class SilentLinkReaper:
+    """
+    Decides which connected centrals to drop: those that have written nothing
+    (the station writes PING every 5 s) for `silent_s` seconds, counted from
+    the later of their connection and the last write.
+    """
+
+    def __init__(self, silent_s: float) -> None:
+        self.silent_s = silent_s
+        self._since: dict = {}
+
+    def check(self, connected, last_write: float, now: float) -> list:
+        for path in list(self._since):
+            if path not in connected:
+                del self._since[path]
+        stale = []
+        if self.silent_s <= 0:
+            return stale
+        for path in connected:
+            since = self._since.setdefault(path, now)
+            if now - max(since, last_write) > self.silent_s:
+                stale.append(path)
+                self._since[path] = now     # give the disconnect time to land
+        return stale
+
+
+def _connected_devices(bus, adapter_path: str) -> dict:
+    import dbus
+
+    om = dbus.Interface(bus.get_object(BLUEZ_SERVICE_NAME, "/"), DBUS_OM_IFACE)
+    found = {}
+    for path, interfaces in om.GetManagedObjects().items():
+        device = interfaces.get(DEVICE_IFACE)
+        if device and str(path).startswith(str(adapter_path) + "/") and bool(device.get("Connected", False)):
+            found[str(path)] = str(device.get("Address", path))
+    return found
+
+
+def _disconnect_stale_devices(bus, adapter_path: str) -> None:
+    """
+    A link that survived a restart of this process still points at the old GATT
+    application (stale handles, no subscription): the station would stay
+    "connected" but deaf. Drop it so the station reconnects cleanly.
+    """
+    import dbus
+
+    om = dbus.Interface(bus.get_object(BLUEZ_SERVICE_NAME, "/"), DBUS_OM_IFACE)
+    for path, interfaces in om.GetManagedObjects().items():
+        device = interfaces.get(DEVICE_IFACE)
+        if not device or not str(path).startswith(str(adapter_path) + "/"):
+            continue
+        if not bool(device.get("Connected", False)):
+            continue
+        try:
+            dbus.Interface(bus.get_object(BLUEZ_SERVICE_NAME, path), DEVICE_IFACE).Disconnect()
+            LOG.info("[BLE] Conexion previa cerrada: %s", device.get("Address", path))
+        except dbus.exceptions.DBusException as exc:
+            LOG.warning("[BLE] No se pudo cerrar la conexion previa %s: %s", path, exc)
+
+
+def sd_notify(message: str) -> None:
+    """systemd notification (READY=1, WATCHDOG=1); no-op outside systemd."""
+    address = os.environ.get("NOTIFY_SOCKET")
+    if not address:
+        return
+    if address.startswith("@"):
+        address = "\0" + address[1:]
+    try:
+        with socket.socket(socket.AF_UNIX, socket.SOCK_DGRAM) as sock:
+            sock.connect(address)
+            sock.sendall(message.encode())
+    except OSError:
+        pass
+
+
 class BLEServer:
     def __init__(self, settings: Settings, qr_buffer: QRBuffer) -> None:
         self._settings = settings
         self._buffer = qr_buffer
+        #  Refreshed by the main loop every 500 ms; app.py restarts the process
+        #  if it stops moving (a wedged D-Bus/GLib loop never recovers by itself).
+        self.last_tick = time.monotonic()
+        self.stop_reason: str = ""
 
     def run(self) -> None:  # pragma: no cover - runtime BLE path
         import dbus
@@ -269,7 +372,10 @@ class BLEServer:
         adapter_props = dbus.Interface(bus.get_object(BLUEZ_SERVICE_NAME, adapter_path), DBUS_PROP_IFACE)
         adapter_props.Set(ADAPTER_IFACE, "Powered", dbus.Boolean(1))
 
+        _disconnect_stale_devices(bus, adapter_path)
+
         app_path = "/org/bluez/rspi_qr_ble"
+        server = self
 
         class ManagedApplication(Application, dbus.service.Object):
             def __init__(self, bus, path: str):
@@ -382,7 +488,12 @@ class BLEServer:
 
             @dbus.service.method(LE_ADVERTISEMENT_IFACE, in_signature="", out_signature="")
             def Release(self):
-                LOG.info("[BLE] Advertisement released")
+                # BlueZ dropped our advertisement (e.g. bluetoothd restarted):
+                # nobody can find the reader any more. Exit so systemd restarts
+                # us and everything is registered again.
+                LOG.error("[BLE] Advertisement released por BlueZ: reiniciando")
+                server.stop_reason = "advertisement released"
+                loop.quit()
 
         app = ManagedApplication(bus, app_path)
         service = ManagedService(bus, 0, self._settings, self._buffer)
@@ -394,11 +505,53 @@ class BLEServer:
 
         loop = GLib.MainLoop()
 
+        reaper = SilentLinkReaper(self._settings.ble_silent_link_s)
+        ticks = {"n": 0}
+
+        def _reap_silent_links(now: float) -> None:
+            import dbus
+
+            try:
+                connected = _connected_devices(bus, adapter_path)
+            except dbus.exceptions.DBusException as exc:
+                LOG.warning("[BLE] No se pudo listar las centrales conectadas: %s", exc)
+                return
+            last_write = service.request_characteristic.last_write
+            for path in reaper.check(connected, last_write, now):
+                LOG.warning("[BLE] Central %s sin actividad %ds: desconectando (enlace zombie)",
+                            connected[path], reaper.silent_s)
+                try:
+                    dbus.Interface(bus.get_object(BLUEZ_SERVICE_NAME, path), DEVICE_IFACE).Disconnect(
+                        reply_handler=lambda: None,
+                        error_handler=lambda e: LOG.warning("[BLE] Disconnect fallo: %s", e),
+                    )
+                except dbus.exceptions.DBusException as exc:
+                    LOG.warning("[BLE] Disconnect fallo: %s", exc)
+
         def _tick_ack_timeout():
+            self.last_tick = time.monotonic()
+            sd_notify("WATCHDOG=1")
+            ticks["n"] += 1
+            if ticks["n"] % 4 == 0:          # every 2 s
+                _reap_silent_links(self.last_tick)
             if self._buffer.rearm_if_timed_out():
                 LOG.info("[BLE] ACK timeout - QR rearmado para proximo request")
             self._buffer.expire()
             return True
+
+        def _on_bluez_owner_changed(name, old_owner, new_owner):
+            if name == BLUEZ_SERVICE_NAME and old_owner and old_owner != new_owner:
+                LOG.error("[BLE] bluetoothd se reinicio: saliendo para registrar todo de nuevo")
+                self.stop_reason = "bluetoothd restarted"
+                loop.quit()
+
+        bus.add_signal_receiver(
+            _on_bluez_owner_changed,
+            signal_name="NameOwnerChanged",
+            dbus_interface="org.freedesktop.DBus",
+            bus_name="org.freedesktop.DBus",
+            arg0=BLUEZ_SERVICE_NAME,
+        )
 
         GLib.timeout_add(500, _tick_ack_timeout)
 
@@ -407,13 +560,28 @@ class BLEServer:
 
         def _on_app_error(error):
             LOG.error("Failed to register GATT application: %s", error)
+            self.stop_reason = f"GATT registration error: {error}"
             loop.quit()
 
         def _on_ad_registered():
-            LOG.info("[BLE] Advertising activo - nombre: %s", self._settings.ble_device_name)
+            interval = (
+                f"{ad.min_interval_ms}-{ad.max_interval_ms} ms" if ad.min_interval_ms else "default"
+            )
+            LOG.info("[BLE] Advertising activo - nombre: %s (intervalo %s)",
+                     self._settings.ble_device_name, interval)
+            sd_notify("READY=1")
 
         def _on_ad_error(error):
+            if ad.min_interval_ms:
+                # Older BlueZ / no -E: retry with the default interval.
+                LOG.warning("[BLE] Intervalo de advertising rechazado (%s); usando el default", error)
+                ad.min_interval_ms = ad.max_interval_ms = 0
+                ad_manager.RegisterAdvertisement(
+                    ad.get_path(), {}, reply_handler=_on_ad_registered, error_handler=_on_ad_error
+                )
+                return
             LOG.error("Failed to register advertisement: %s", error)
+            self.stop_reason = f"advertisement error: {error}"
             loop.quit()
 
         gatt_manager.RegisterApplication(app.get_path(), {}, reply_handler=_on_app_registered, error_handler=_on_app_error)
@@ -421,3 +589,4 @@ class BLEServer:
 
         LOG.info("[SYS] Esperando escaneo de QR...")
         loop.run()
+        raise RuntimeError(f"BLE server stopped: {self.stop_reason or 'main loop exited'}")
