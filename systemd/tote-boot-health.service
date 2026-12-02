@@ -1,0 +1,11 @@
+[Unit]
+Description=Tote camera boot and health evidence
+After=systemd-journald.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/sbin/tote-boot-diagnostics snapshot
+TimeoutStartSec=60
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=tote-boot-health

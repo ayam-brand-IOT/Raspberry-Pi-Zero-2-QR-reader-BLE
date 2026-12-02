@@ -1,0 +1,12 @@
+[Unit]
+Description=Tote camera CPU temperature recorder
+
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/lib/tote/thermal_monitor.py
+Restart=always
+RestartSec=5
+SyslogIdentifier=tote-thermal
+UMask=0077
+
+[Install]
+WantedBy=default.target
