@@ -201,6 +201,16 @@ class CameraScanner:
         self._stop_event = threading.Event()
         self._thread: Optional[threading.Thread] = None
         self._gate = ScanGate(settings.qr_disappear_reset_ms)
+        #  For the health report (status.py). Times are time.monotonic(), 0 = never.
+        self.camera_up = False
+        self.frames = 0
+        self.last_frame_at = 0.0
+        self.decoded_frames = 0
+        self.last_seen_qr = ""
+        self.last_seen_at = 0.0
+        self.scans = 0
+        self.camera_errors = 0
+        self.last_error = ""
 
     def start(self) -> None:
         if self._thread is not None:
@@ -233,7 +243,11 @@ class CameraScanner:
             try:
                 self._run_camera_loop()
             except Exception as exc:  # pragma: no cover - runtime hardware path
+                self.camera_errors += 1
+                self.last_error = str(exc)[:200]
                 LOG.warning("Camera unavailable: %s", exc)
+            finally:
+                self.camera_up = False
 
             if self._stop_event.is_set():
                 break
@@ -261,15 +275,24 @@ class CameraScanner:
         LOG.info("Camera scanner started (%d decode worker%s)",
                  workers, "" if workers == 1 else "s")
 
+        self.camera_up = True
         try:
             while not self._stop_event.is_set():
                 # capture.read() blocks until the camera's next frame, so the
                 # loop paces itself; no sleep is needed to stay off the CPU.
-                for decoded in pipeline.feed(capture.read()):
-                    if decoded and self._on_seen is not None:
-                        self._on_seen(decoded)
+                frame = capture.read()
+                self.frames += 1
+                self.last_frame_at = time.monotonic()
+                for decoded in pipeline.feed(frame):
+                    if decoded:
+                        self.decoded_frames += 1
+                        self.last_seen_qr = decoded
+                        self.last_seen_at = time.monotonic()
+                        if self._on_seen is not None:
+                            self._on_seen(decoded)
                     emitted = self._gate.observe(decoded)
                     if emitted:
+                        self.scans += 1
                         LOG.info("QR detected: %s", emitted)
                         self._on_scan(emitted)
                 if sleep_s:

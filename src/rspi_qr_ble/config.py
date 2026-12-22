@@ -86,5 +86,9 @@ class Settings:
     #  station's PING every 5 s) for this long: a half-dead link keeps the
     #  reader from advertising and the station could not reconnect. 0 = off.
     ble_silent_link_s: int = _env_int("BLE_SILENT_LINK_S", 20)
+    #  Live status for the health service (tools/cam_health.py). In RAM so it
+    #  costs the SD card nothing. Empty or 0 = off.
+    status_file: str = os.getenv("STATUS_FILE", "/dev/shm/rspi-qr-ble-status.json")
+    status_interval_s: int = _env_int("STATUS_INTERVAL_S", 5)
     log_level: str = os.getenv("LOG_LEVEL", "INFO").upper()
 

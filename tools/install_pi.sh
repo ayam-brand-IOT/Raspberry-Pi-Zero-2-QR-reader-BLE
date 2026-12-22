@@ -85,4 +85,7 @@ sleep 10
 systemctl --no-pager status rspi-qr-ble.service || true
 journalctl -u rspi-qr-ble --no-pager -n 20 || true
 
+echo "== Health service (tote-cam-health)"
+bash "${REPO_DIR}/tools/install_cam_health.sh" "${ROLE}"
+
 echo "== LISTO"

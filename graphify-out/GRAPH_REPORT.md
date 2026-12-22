@@ -1,12 +1,12 @@
-# Graph Report - /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE  (2026-11-17)
+# Graph Report - /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE  (2026-12-21)
 
 ## Corpus Check
-- 15 files · ~25,068 words
+- 22 files · ~34,827 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 210 nodes · 511 edges · 9 communities detected
-- Extraction: 57% EXTRACTED · 43% INFERRED · 0% AMBIGUOUS · INFERRED: 219 edges (avg confidence: 0.65)
+- 335 nodes · 810 edges · 11 communities detected
+- Extraction: 59% EXTRACTED · 41% INFERRED · 0% AMBIGUOUS · INFERRED: 329 edges (avg confidence: 0.66)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
@@ -19,91 +19,101 @@
 - [[_COMMUNITY_Community 6|Community 6]]
 - [[_COMMUNITY_Community 7|Community 7]]
 - [[_COMMUNITY_Community 8|Community 8]]
+- [[_COMMUNITY_Community 9|Community 9]]
+- [[_COMMUNITY_Community 10|Community 10]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `Settings` - 41 edges
-2. `QRBuffer` - 37 edges
+1. `Settings` - 63 edges
+2. `QRBuffer` - 52 edges
 3. `PolarityPlanner` - 35 edges
-4. `DecodePipeline` - 31 edges
-5. `ScanGate` - 26 edges
+4. `ScanGate` - 32 edges
+5. `DecodePipeline` - 31 edges
 6. `main()` - 17 edges
-7. `CameraScanner` - 15 edges
-8. `QRDataCharacteristic` - 12 edges
-9. `FakeClock` - 11 edges
-10. `FakeDetector` - 11 edges
+7. `collect()` - 16 edges
+8. `CameraScanner` - 16 edges
+9. `QRDataCharacteristic` - 14 edges
+10. `healthy_sample()` - 13 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `_LocatingDecoder` --uses--> `DecodePipeline`  [INFERRED]
-  /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py → /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py
-- `_LocatingDecoder` --uses--> `PolarityPlanner`  [INFERRED]
-  /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py → /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py
+- `test_env_file_overrides_defaults()` --calls--> `Settings`  [INFERRED]
+  /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tests/test_ble_link.py → /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/config.py
 - `_LocatingDecoder` --uses--> `Settings`  [INFERRED]
   /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py → /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/config.py
-- `Meter` --uses--> `DecodePipeline`  [INFERRED]
-  /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py → /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py
-- `Meter` --uses--> `PolarityPlanner`  [INFERRED]
-  /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py → /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/camera_scanner.py
+- `Meter` --uses--> `Settings`  [INFERRED]
+  /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py → /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/config.py
+- `FrameStore` --uses--> `Settings`  [INFERRED]
+  /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py → /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/config.py
+- `MjpegHandler` --uses--> `Settings`  [INFERRED]
+  /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/tools/qr_debug_live.py → /Users/elw/Documents/Programacion/Fish_proyect/Projects/Tote/Rspi_QR_BLE/src/rspi_qr_ble/config.py
 
 ## Communities
 
 ### Community 0 - "Community 0"
-Cohesion: 0.07
-Nodes (15): main(), Advertisement, Application, BLEServer, Characteristic, FailedException, _find_adapter(), InvalidArgsException (+7 more)
+Cohesion: 0.06
+Nodes (42): main(), Exit (and let systemd restart us) if the BLE main loop stops ticking: a     wedg, _start_watchdog(), CameraScanner, CameraUnavailableError, DecoderUnavailableError, make_decoder(), _OpenCVCapture (+34 more)
 
 ### Community 1 - "Community 1"
-Cohesion: 0.08
-Nodes (14): CameraUnavailableError, _OpenCVCapture, _Picamera2Capture, FrameStore, _LocatingDecoder, main(), Meter, MjpegHandler (+6 more)
+Cohesion: 0.07
+Nodes (58): append_history(), bluetooth_adapter(), collect(), compact(), config(), default_gateway(), evaluate(), freq_to_channel() (+50 more)
 
 ### Community 2 - "Community 2"
-Cohesion: 0.16
-Nodes (23): DecodePipeline, PolarityPlanner, drain(), FakeDecoder, invert(), White-on-black labels and parallel decoding.  Found in Malaysia: an inverted tot, Frame 'a' is slow and 'b' fast; 'a' must still be reported first., OpenCV's detector is not thread-safe: never share one across workers. (+15 more)
+Cohesion: 0.08
+Nodes (34): DecodePipeline, _invert(), PolarityPlanner, FrameStore, _LocatingDecoder, main(), Meter, MjpegHandler (+26 more)
 
 ### Community 3 - "Community 3"
-Cohesion: 0.19
-Nodes (15): QRBuffer, Drops the buffered QR if its TTL ran out. Returns True when it did., Holds the last QR the camera read until the ESP32 confirms it with ACK.      Two, Called on every decoded frame: refreshes the buffered code's sighting time., FakeClock, Nov 17 14:20: T011 left the station unused; the next tote got its ID., test_ack_clears_only_after_send(), test_continuous_sightings_keep_qr_fresh() (+7 more)
+Cohesion: 0.06
+Nodes (21): Application, Characteristic, _disconnect_stale_devices(), FailedException, _find_adapter(), InvalidArgsException, NotSupportedException, QRDataCharacteristic (+13 more)
 
 ### Community 4 - "Community 4"
-Cohesion: 0.15
-Nodes (20): CameraScanner, _decode_frame(), DecoderUnavailableError, _invert(), make_decoder(), _OpenCVDecoder, FakeDetector, Guards against the OpenCV failure seen on the plant Pi: detectAndDecodeMulti rai (+12 more)
+Cohesion: 0.14
+Nodes (21): QRRequestCharacteristic, BufferSnapshot, QRBuffer, Drops the buffered QR if its TTL ran out. Returns True when it did., Holds the last QR the camera read until the ESP32 confirms it with ACK.      Two, Called on every decoded frame: refreshes the buffered code's sighting time., make_link(), test_ping_answers_pong_without_touching_the_buffer() (+13 more)
 
 ### Community 5 - "Community 5"
-Cohesion: 0.13
-Nodes (16): True when the next frame should be decoded inverted., Decodes frames on several threads and hands results back in capture order., Queues a frame and returns, oldest first, every result that is ready.         Bl, Keeps trying. A camera that is unplugged, still enumerating at boot, or, Keeps trying. A camera that is unplugged, still enumerating at boot, or, Returns `decode(frame) -> code | None`.      "auto" prefers zbar and quietly fal, Decodes at most one symbol per frame.          The multi-symbol pass is opt-in b, Decodes at most one symbol per frame.          The multi-symbol pass is opt-in b (+8 more)
+Cohesion: 0.17
+Nodes (13): BLEServer, Tracks which stations are linked, from the periodic BlueZ listing., _age(), Live status of the reader for the health service (tools/cam_health.py).  Every f, Seconds since a monotonic timestamp, None when it never happened., Atomic: the health service never reads half a file., StatusReporter, Clock (+5 more)
 
 ### Community 6 - "Community 6"
-Cohesion: 0.27
-Nodes (3): QRDataCharacteristic, _to_dbus_bytes(), main()
+Cohesion: 0.21
+Nodes (12): Advertisement, Decides which connected centrals to drop: those that have written nothing     (t, SilentLinkReaper, fake_dbus(), The PING/PONG liveness probe and the advertising interval., Just enough of python-dbus for the characteristic objects (no BlueZ)., test_advertisement_carries_fast_interval_by_default(), test_advertisement_interval_can_be_turned_off() (+4 more)
 
 ### Community 7 - "Community 7"
+Cohesion: 0.26
+Nodes (9): _decode_frame(), FakeDetector, Guards against the OpenCV failure seen on the plant Pi: detectAndDecodeMulti rai, The expensive multi pass must not run unless it was asked for., test_a_crash_in_both_passes_yields_no_code(), test_blank_decode_is_none(), test_multi_crash_falls_back_to_the_single_pass(), test_multi_result_wins_when_it_works() (+1 more)
+
+### Community 8 - "Community 8"
+Cohesion: 1.0
+Nodes (2): collect_samples(), monitor()
+
+### Community 9 - "Community 9"
 Cohesion: 1.0
 Nodes (1): QR camera reader over BLE for Raspberry Pi Zero 2.
 
-### Community 8 - "Community 8"
+### Community 10 - "Community 10"
 Cohesion: 1.0
 Nodes (0): 
 
 ## Knowledge Gaps
-- **5 isolated node(s):** `Holds the last QR the camera read until the ESP32 confirms it with ACK.      Two`, `Called on every decoded frame: refreshes the buffered code's sighting time.`, `Drops the buffered QR if its TTL ran out. Returns True when it did.`, `Emit a QR value only on a new sighting edge.      A camera can decode the same Q`, `QR camera reader over BLE for Raspberry Pi Zero 2.`
+- **19 isolated node(s):** `Same Rspi_QR_BLE/.env the reader uses; the service's environment wins.`, ``vcgencmd get_throttled` -> {"raw": "0x50005", "under_voltage_now": True, ...}.`, `Retry and loss counters from `iw dev wlan0 station dump` (cumulative).`, `iputils ping summary -> sent, received, duplicates, errors, loss %, rtt.`, `The reader's own status file; `stale_s` says how old it is.` (+14 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **Thin community `Community 7`** (2 nodes): `QR camera reader over BLE for Raspberry Pi Zero 2.`, `__init__.py`
+- **Thin community `Community 9`** (2 nodes): `QR camera reader over BLE for Raspberry Pi Zero 2.`, `__init__.py`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 8`** (1 nodes): `conftest.py`
+- **Thin community `Community 10`** (1 nodes): `conftest.py`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Settings` connect `Community 5` to `Community 0`, `Community 1`, `Community 2`, `Community 4`, `Community 6`?**
-  _High betweenness centrality (0.459) - this node is a cross-community bridge._
-- **Why does `QRBuffer` connect `Community 3` to `Community 0`, `Community 6`?**
-  _High betweenness centrality (0.258) - this node is a cross-community bridge._
-- **Why does `PolarityPlanner` connect `Community 2` to `Community 1`, `Community 4`, `Community 5`?**
-  _High betweenness centrality (0.161) - this node is a cross-community bridge._
-- **Are the 40 inferred relationships involving `Settings` (e.g. with `_LocatingDecoder` and `Meter`) actually correct?**
-  _`Settings` has 40 INFERRED edges - model-reasoned connections that need verification._
-- **Are the 23 inferred relationships involving `QRBuffer` (e.g. with `FakeClock` and `Nov 17 14:20: T011 left the station unused; the next tote got its ID.`) actually correct?**
-  _`QRBuffer` has 23 INFERRED edges - model-reasoned connections that need verification._
+- **Why does `Settings` connect `Community 0` to `Community 2`, `Community 3`, `Community 4`, `Community 5`, `Community 6`?**
+  _High betweenness centrality (0.465) - this node is a cross-community bridge._
+- **Why does `QRBuffer` connect `Community 4` to `Community 0`, `Community 3`, `Community 5`, `Community 6`?**
+  _High betweenness centrality (0.174) - this node is a cross-community bridge._
+- **Why does `FrameStore` connect `Community 2` to `Community 0`?**
+  _High betweenness centrality (0.118) - this node is a cross-community bridge._
+- **Are the 62 inferred relationships involving `Settings` (e.g. with `_LocatingDecoder` and `Meter`) actually correct?**
+  _`Settings` has 62 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 38 inferred relationships involving `QRBuffer` (e.g. with `The PING/PONG liveness probe and the advertising interval.` and `Just enough of python-dbus for the characteristic objects (no BlueZ).`) actually correct?**
+  _`QRBuffer` has 38 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 29 inferred relationships involving `PolarityPlanner` (e.g. with `_LocatingDecoder` and `Meter`) actually correct?**
   _`PolarityPlanner` has 29 INFERRED edges - model-reasoned connections that need verification._
-- **Are the 24 inferred relationships involving `DecodePipeline` (e.g. with `_LocatingDecoder` and `Meter`) actually correct?**
-  _`DecodePipeline` has 24 INFERRED edges - model-reasoned connections that need verification._
+- **Are the 28 inferred relationships involving `ScanGate` (e.g. with `CameraUnavailableError` and `DecoderUnavailableError`) actually correct?**
+  _`ScanGate` has 28 INFERRED edges - model-reasoned connections that need verification._

@@ -9,6 +9,7 @@ from .ble_gatt_server import BLEServer
 from .camera_scanner import CameraScanner
 from .config import Settings
 from .qr_buffer import QRBuffer
+from .status import StatusReporter
 
 
 def _start_watchdog(server: BLEServer, timeout_s: int, log: logging.Logger) -> None:
@@ -69,6 +70,9 @@ def main() -> None:
 
     server = BLEServer(settings, qr_buffer)
     _start_watchdog(server, settings.ble_watchdog_s, log)
+    StatusReporter(settings, server, scanner, qr_buffer).start(
+        settings.status_file, settings.status_interval_s
+    )
 
     try:
         scanner.start()

@@ -1,6 +1,6 @@
 # Rspi_QR_BLE
 
-Servidor BLE GATT para Raspberry Pi Zero 2 que lee códigos QR por cámara y los entrega al ESP32 (`tote_inbound` / `tote_outbound`) mediante el protocolo `GET → NOTIFY → ACK`.
+Servidor BLE GATT para Raspberry Pi (Zero 2 W o 3B+) que lee códigos QR por cámara y los entrega al ESP32 (`tote_inbound` / `tote_outbound`) mediante el protocolo `GET → NOTIFY → ACK`.
 
 Reemplaza al proyecto anterior `QR-Reader-BLE`, manteniendo el mismo contrato BLE para no modificar el firmware del ESP32.
 
@@ -31,6 +31,18 @@ ESP32 (central)               Pi (peripheral)
 - Si el ESP32 no envía `ACK` dentro de `ACK_TIMEOUT_MS` (por defecto 15 s), el QR queda **rearmado** para el siguiente `GET`.
 - **QR vencido:** si un tote se va sin que su QR se use (por ejemplo, llenado en modo manual), el siguiente tote no hereda su ID. Un `GET` solo entrega el QR si la cámara lo vio en los últimos `QR_FRESH_MS`; si no, responde `NO_QR` y el ESP32 vuelve a pedir a los 3 s. Además, un QR que nadie ha visto en `QR_TTL_MS` se borra del buffer. Ambos tiempos cuentan desde la última vez que la cámara vio el código, así que un tote quieto frente a la cámara no se vence.
 - El ESP32 (`tote_inbound`) realiza un `GET` cada 3 segundos mientras está en estado `WAITING_TOTE_ID`.
+- **`PING` → `PONG`:** la estación (firmware `net-2.0.6` o más nuevo) escribe `PING` cada 5 s y el lector responde `PONG` por notify, sin tocar el buffer ni contar como `ACK`. Así la estación distingue un enlace vivo de uno muerto.
+
+### Enlace con la estación
+
+Desde noviembre 2026 el lector cuida que un enlace muerto no deje a la estación sin poder reconectar:
+
+- **Al arrancar** cierra cualquier conexión que quedó de una ejecución anterior (apunta a una aplicación GATT vieja: la estación quedaría "conectada" pero sorda).
+- **Enlace silencioso:** si una central conectada no escribe nada (ni el `PING` de cada 5 s) durante `BLE_SILENT_LINK_S` (20 s), el lector la desconecta. Un enlace a medias impide que el lector se anuncie y que la estación lo vuelva a encontrar.
+- **Anuncio rápido:** se anuncia cada 100–150 ms (`ADV_MIN_INTERVAL_MS` / `ADV_MAX_INTERVAL_MS`) para que la estación lo encuentre pronto tras perder el enlace.
+- **Watchdog de systemd:** si el ciclo BLE deja de avanzar `BLE_WATCHDOG_S` (30 s), el proceso termina y systemd lo reinicia. También sale (y se reinicia) si BlueZ libera el anuncio o si `bluetoothd` se reinicia, para registrar todo de nuevo.
+
+Medido en planta (2026-11-19): tras reiniciar el servicio del lector, la estación vuelve a estar conectada en 12–14 s.
 
 ---
 
@@ -109,9 +121,65 @@ El diagnóstico también enumera archivos de fallo persistente en `pstore` cuand
 el kernel y el hardware los proporcionan. Los registros anteriores a la
 instalación que estaban únicamente en RAM se perdieron al reiniciar.
 
+## Health de la cámara (`tote-cam-health`)
+
+Un servicio aparte toma una muestra cada minuto del estado de la Pi. La guarda
+en la microSD y la manda al backend, donde sale en `GET /api/stations/health`
+(campo `cameras`).
+
+| Qué | De dónde |
+|---|---|
+| Enlace BLE con la estación: dirección conectada y desde cuándo, si se anuncia, último `GET` / `PING` / `ACK`, último QR entregado, conexiones y desconexiones | Archivo de estado del lector |
+| Cámara: si corre, fps, último QR visto, errores | Archivo de estado del lector |
+| Buffer: QR guardado, esperando `ACK` | Archivo de estado del lector |
+| Temperatura, under-voltage / throttling (`vcgencmd get_throttled`), RAM, microSD, carga, reloj sincronizado | Sistema |
+| WiFi: SSID, AP (BSSID), canal, señal, bitrate, reintentos y fallos de envío, IP | `iw` |
+| Ping (pérdida, latencia, **respuestas duplicadas**) al router, al servidor y a la estación ESP32 de esta cámara | `ping` |
+| Servicios `rspi-qr-ble`, `qr-live`, `bluetooth` (activo y reinicios) y adaptador Bluetooth | `systemctl`, BlueZ |
+
+Cada muestra trae un `status` (`ok` / `warn` / `fail`) y la lista de problemas
+con un código fijo. Algunos ejemplos: `ble_no_station` (la estación no está
+enlazada por BLE), `camera_no_frames`, `preview_running` (el preview `qr-live`
+tiene la cámara), `under_voltage`, `temp_high`, `wifi_roamed`,
+`gateway_duplicates` (respuestas duplicadas: posible bucle en la red) y
+`station_unreachable`. La lista completa está en `evaluate()` de
+`tools/cam_health.py`.
+
+**Cómo funciona.** El lector escribe su estado cada 5 s en
+`/dev/shm/rspi-qr-ble-status.json`. Como está en RAM, no gasta la microSD.
+`tools/cam_health.py` corre con el Python del sistema y solo usa la librería
+estándar, así que sigue reportando aunque el venv del lector esté roto. Guarda
+`~/.local/state/tote-cam-health/latest.json` y `history.jsonl`: una línea
+compacta por minuto, con rotación a 2 MB × 5 archivos, unas dos semanas. Al
+journal solo escribe **cuando cambia** la lista de problemas, así que
+`journalctl -t tote-cam-health` se lee como una línea de tiempo.
+
+```bash
+sudo bash tools/install_cam_health.sh inbound    # o outbound; install_pi.sh ya lo llama
+python3 tools/cam_health.py show                 # última muestra + cambios recientes
+python3 tools/cam_health.py once                 # muestra nueva ahora (no guarda ni envía)
+journalctl -t tote-cam-health --since today      # cuándo empezó y terminó cada problema
+```
+
+Desde cualquier equipo de la red, sin entrar a la Pi:
+`curl http://10.20.30.100:3000/api/cameras/health?history=60`. Muestra la
+última muestra completa de cada cámara y la última hora compacta. Si una Pi
+deja de reportar 3 minutos, el backend la marca `fail` con `no_reports`.
+
+| Variable | Default | Descripción |
+|---|---|---|
+| `CAM_ROLE` | `inbound` | Nombre con el que reporta (lo pone el instalador) |
+| `STATION_IP` | `192.168.100.21` / `.22` | ESP32 al que también se hace ping (lo pone el instalador; vacío = no) |
+| `HEALTH_INTERVAL_S` | `60` | Segundos entre muestras |
+| `HEALTH_URL` | `http://10.20.30.100:3000/api/cameras/health` | A dónde se envía; vacío = solo local |
+| `HEALTH_SERVER` | `10.20.30.100` | Servidor al que se hace ping |
+| `STATUS_FILE` / `STATUS_INTERVAL_S` | `/dev/shm/rspi-qr-ble-status.json` / `5` | Archivo de estado del lector (lo usan el lector y el servicio) |
+
+Se pueden poner en el `.env` del repo, igual que las del lector.
+
 ## Variables de entorno
 
-Todas tienen valor por defecto; en producción se configuran en el unit de systemd.
+Todas tienen valor por defecto. En producción se configuran en el unit de systemd o, para ajustes de una sola Pi sin `sudo`, en el archivo `Rspi_QR_BLE/.env` (líneas `CLAVE=valor`; otra ruta con `RSPI_QR_BLE_ENV`). Lo que ya venga en el entorno del servicio gana sobre el `.env`. Tras cambiar el `.env` hay que reiniciar el servicio: como corre con el usuario de la Pi, basta con `kill <MainPID>` (`systemctl show -p MainPID --value rspi-qr-ble`) y systemd lo levanta otra vez (`Restart=always`).
 
 | Variable | Default | Descripción |
 |---|---|---|
@@ -132,6 +200,9 @@ Todas tienen valor por defecto; en producción se configuran en el unit de syste
 | `CAMERA_HEIGHT` | `480` | Resolución vertical de captura (720p da 1.3 fps en la Zero 2 W) |
 | `CAMERA_INDEX` | `0` | Índice de cámara OpenCV (solo si `CAMERA_BACKEND=opencv`) |
 | `CAMERA_BACKEND` | `picamera2` | `picamera2` (Pi CSI, captura YUV420) o `opencv` (USB/webcam) |
+| `ADV_MIN_INTERVAL_MS` / `ADV_MAX_INTERVAL_MS` | `100` / `150` | Intervalo de anuncio BLE. `0` = el de BlueZ |
+| `BLE_WATCHDOG_S` | `30` | Segundos sin avanzar el ciclo BLE antes de salir para que systemd reinicie |
+| `BLE_SILENT_LINK_S` | `20` | Desconecta una central que no escribe nada (ni `PING`) en estos segundos. `0` = desactivado |
 | `LOG_LEVEL` | `INFO` | `DEBUG`, `INFO`, `WARNING`, `ERROR` |
 
 ---
@@ -161,7 +232,7 @@ lo carga antes de arrancar cualquier hilo.
 
 ---
 
-## Despliegue en Raspberry Pi Zero 2
+## Despliegue en Raspberry Pi (Zero 2 W / 3B+)
 
 Probado en Raspberry Pi OS Bookworm y en Debian/Raspbian 13 (trixie) con cámara
 CSI y Bluetooth integrado.
@@ -195,8 +266,22 @@ pone como drop-in en `/etc/systemd/system/rspi-qr-ble.service.d/outbound.conf`;
 con el rol inbound lo quita. Para ver qué valores tiene el servicio:
 `systemctl show rspi-qr-ble -p Environment`.
 
-Despliegues actuales: `cam-inbound` (usuario `tristan`) y `cam-outbound`
-(usuario `cam`), las dos Pi Zero 2 W con OV5647.
+Despliegues actuales (diciembre 2026):
+
+| Host | Usuario | Hardware | Notas |
+|---|---|---|---|
+| `cam-inbound` | `tristan` | Raspberry Pi 3B+ con OV5647 (desde 2026-11-25; antes Zero 2 W, misma microSD) | `.env` con `QR_FRESH_MS=5000` y `QR_TTL_MS=180000` (los mismos valores por defecto que usa outbound; caducidad activada el 2026-12-01). WiFi CFPP-Iot fijado al AP `EC:1B:5F:82:57:61` (canal 11) |
+| `cam-outbound` | `cam` | Raspberry Pi Zero 2 W con OV5647 | Sin `.env`: usa los valores por defecto |
+
+### Cambiar la Pi de un lector
+
+Se puede pasar la microSD a otra Pi, pero **la dirección Bluetooth cambia** con el hardware. La estación guarda la dirección del último lector con el que conectó y la intenta primero:
+
+- Con firmware **`net-2.0.9` o más nuevo** no hay que hacer nada: si nadie contesta en esa dirección, la estación escanea por nombre/UUID, encuentra la Pi nueva en segundos y guarda su dirección. Se ve en `GET /api/stations/health` como `ble_scan_found addr=… known=…` y luego `ble_up … via=scan`; el heartbeat muestra la dirección guardada en `ble_addr`.
+- Con firmware anterior la estación se queda intentando la dirección vieja (sale como `ble_setup_failed discovery timeout`) y no se recupera sola. Actualizar el firmware de la estación.
+
+Para ver la dirección de la Pi: `hciconfig hci0` (`BD Address`).
+
 
 ### Instalación paso a paso
 
@@ -352,7 +437,7 @@ pip install pytest
 pytest tests/
 ```
 
-Los tests cubren `QRBuffer` y `ScanGate` (lógica pura, sin hardware).
+Los tests cubren la lógica pura, sin hardware: `QRBuffer`, `ScanGate`, el enlace BLE, el archivo de estado (`test_status.py`) y los parsers y reglas del servicio de health (`test_cam_health.py`).
 
 ---
 

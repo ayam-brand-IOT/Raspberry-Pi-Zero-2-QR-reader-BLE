@@ -1,0 +1,23 @@
+[Unit]
+Description=Tote camera health (link, temperature, BLE, camera) every minute
+After=network-online.target rspi-qr-ble.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/Tote/Rspi_QR_BLE
+Environment=PYTHONUNBUFFERED=1
+# Set by tools/install_cam_health.sh from the role (overridable in .env).
+Environment=CAM_ROLE=inbound
+Environment=STATION_IP=192.168.100.21
+# System python on purpose: standard library only, so it keeps reporting even
+# when the reader's virtualenv is broken.
+ExecStart=/usr/bin/python3 /home/pi/Tote/Rspi_QR_BLE/tools/cam_health.py run
+Restart=always
+RestartSec=10
+SyslogIdentifier=tote-cam-health
+Nice=10
+
+[Install]
+WantedBy=multi-user.target
