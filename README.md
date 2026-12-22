@@ -155,7 +155,8 @@ journal solo escribe **cuando cambia** la lista de problemas, así que
 `journalctl -t tote-cam-health` se lee como una línea de tiempo.
 
 ```bash
-sudo bash tools/install_cam_health.sh inbound    # o outbound; install_pi.sh ya lo llama
+bash tools/install_cam_health.sh inbound         # o outbound. Sin sudo: servicio de usuario (systemctl --user)
+sudo bash tools/install_cam_health.sh inbound    # con sudo: servicio del sistema; install_pi.sh ya lo llama
 python3 tools/cam_health.py show                 # última muestra + cambios recientes
 python3 tools/cam_health.py once                 # muestra nueva ahora (no guarda ni envía)
 journalctl -t tote-cam-health --since today      # cuándo empezó y terminó cada problema
