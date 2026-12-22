@@ -274,6 +274,14 @@ Despliegues actuales (diciembre 2026):
 | `cam-inbound` | `tristan` | Raspberry Pi 3B+ con OV5647 (desde 2026-11-25; antes Zero 2 W, misma microSD) | `.env` con `QR_FRESH_MS=5000` y `QR_TTL_MS=180000` (los mismos valores por defecto que usa outbound; caducidad activada el 2026-12-01). WiFi CFPP-Iot fijado al AP `EC:1B:5F:82:57:61` (canal 11) |
 | `cam-outbound` | `cam` | Raspberry Pi Zero 2 W con OV5647 | Sin `.env`: usa los valores por defecto |
 
+Desde el 2026-12-22, en las dos Pi `~/Tote/Rspi_QR_BLE` es un checkout de git de la rama `fix/stale-qr-buffer`. Antes era una copia de archivos. Para actualizar, hay que entrar a la Pi y hacer:
+
+1. `git pull`.
+2. Reiniciar el lector, solo si cambió `src/`: `kill $(systemctl show -p MainPID --value rspi-qr-ble)`.
+3. Reiniciar el servicio de health, solo si cambió `tools/cam_health.py`: `systemctl --user restart tote-cam-health`.
+
+Ninguno de estos pasos necesita `sudo`. En las dos Pi `tote-cam-health` corre como servicio de usuario.
+
 ### Cambiar la Pi de un lector
 
 Se puede pasar la microSD a otra Pi, pero **la dirección Bluetooth cambia** con el hardware. La estación guarda la dirección del último lector con el que conectó y la intenta primero:
