@@ -305,6 +305,10 @@ def evaluate(sample: dict, previous: Optional[dict] = None) -> List[dict]:
         add("warn", "under_voltage_seen", "Under-voltage happened since boot: check the power supply")
     if throttled.get("throttled_now"):
         add("warn", "throttled", "CPU is being throttled")
+    elif throttled.get("soft_temp_limit_now"):
+        # The Pi 3B+ slows its CPU from 60 °C: scanning gets slower before
+        # anything else shows it.
+        add("warn", "soft_temp_limit", f"CPU slowed down by heat (soft limit) at {temp} °C")
     if (sysinfo.get("disk_free_pct") or 100) < 10:
         add("warn", "disk_low", f"SD card {sysinfo['disk_free_pct']}% free")
     if (sysinfo.get("mem_available_mb") or 1000) < 50:

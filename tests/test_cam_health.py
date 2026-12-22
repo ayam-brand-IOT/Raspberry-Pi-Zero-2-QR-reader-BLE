@@ -157,6 +157,12 @@ def test_power_and_temperature():
         "temp_warm", "under_voltage_seen"]
 
 
+def test_soft_temperature_limit_warns():
+    # cam-inbound (Pi 3B+) on 2026-12-22: 64.5 °C and throttled=0x80008.
+    sample = healthy_sample(system__temp_c=64.5, system__throttled=cam_health.parse_throttled("0x80008"))
+    assert codes(sample) == ["soft_temp_limit"]
+
+
 def test_changes_against_previous_sample():
     previous = healthy_sample()
     sample = healthy_sample(wifi__bssid="EC:1B:5F:82:62:81")
