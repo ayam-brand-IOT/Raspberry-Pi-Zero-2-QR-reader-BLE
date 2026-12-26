@@ -30,7 +30,7 @@ ESP32 (central)               Pi (peripheral)
 
 - Si el ESP32 no envía `ACK` dentro de `ACK_TIMEOUT_MS` (por defecto 15 s), el QR queda **rearmado** para el siguiente `GET`.
 - **QR vencido:** si un tote se va sin que su QR se use (por ejemplo, llenado en modo manual), el siguiente tote no hereda su ID. Un `GET` solo entrega el QR si la cámara lo vio en los últimos `QR_FRESH_MS`; si no, responde `NO_QR` y el ESP32 vuelve a pedir a los 3 s. Además, un QR que nadie ha visto en `QR_TTL_MS` se borra del buffer. Ambos tiempos cuentan desde la última vez que la cámara vio el código, así que un tote quieto frente a la cámara no se vence.
-- El ESP32 (`tote_inbound`) realiza un `GET` cada 3 segundos mientras está en estado `WAITING_TOTE_ID`.
+- El ESP32 (`tote_inbound`, desde `net-2.0.10`) hace un `GET` mientras cae el hielo y otro mientras cae el agua. Si ninguno trajo el ID, hace un `GET` cada 3 segundos en `WAITING_TOTE_ID`, como antes. Un QR entregado antes de tiempo también recibe su `ACK` y se borra del buffer. Si se cancela ese ciclo y el tote no se mueve, el lector no vuelve a entregar ese código hasta que salga de la vista ~1.2 s (`QR_DISAPPEAR_RESET_MS`).
 - **`PING` → `PONG`:** la estación (firmware `net-2.0.6` o más nuevo) escribe `PING` cada 5 s y el lector responde `PONG` por notify, sin tocar el buffer ni contar como `ACK`. Así la estación distingue un enlace vivo de uno muerto.
 
 ### Enlace con la estación
